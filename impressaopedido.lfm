@@ -1,0 +1,978 @@
+object frmImpressaoPedido: TfrmImpressaoPedido
+  Left = 2650
+  Height = 912
+  Top = 32
+  Width = 943
+  Caption = 'ImpressÃ£o do Pedido'
+  ClientHeight = 912
+  ClientWidth = 943
+  DesignTimePPI = 120
+  OnCreate = FormCreate
+  object rlImpressaoPedido: TRLReport
+    Left = 40
+    Height = 1123
+    Top = 9
+    Width = 794
+    Borders.Sides = sdCustom
+    Borders.DrawLeft = True
+    Borders.DrawTop = True
+    Borders.DrawRight = True
+    Borders.DrawBottom = True
+    DataSource = dtmSolution.dtsPedidoItens
+    Font.Color = clBlack
+    Font.Height = -17
+    Font.Name = 'Arial'
+    object RLBand1: TRLBand
+      Left = 39
+      Height = 616
+      Top = 39
+      Width = 716
+      BandType = btTitle
+      Borders.Sides = sdCustom
+      Borders.DrawLeft = True
+      Borders.DrawTop = True
+      Borders.DrawRight = True
+      Borders.DrawBottom = True
+      object rlpTitulo: TRLPanel
+        Left = 1
+        Height = 72
+        Top = 1
+        Width = 714
+        Align = faTop
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = False
+        Borders.DrawRight = False
+        Borders.DrawBottom = True
+        object RLDBText2: TRLDBText
+          Left = 9
+          Height = 21
+          Top = 42
+          Width = 170
+          DataField = 'NOMEDAEMPRESA'
+          DataSource = dtmSolution.dtsSystem
+          Font.Color = clBlack
+          Font.Height = -18
+          Font.Name = 'Arial'
+          ParentFont = False
+        end
+        object RLDBText1: TRLDBText
+          Left = 9
+          Height = 32
+          Top = 4
+          Width = 232
+          DataField = 'STATUS_PEDIDO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          Font.Color = clBlack
+          Font.Height = -27
+          Font.Name = 'Arial'
+          ParentFont = False
+        end
+        object RLLabel1: TRLLabel
+          Left = 288
+          Height = 19
+          Top = 6
+          Width = 118
+          Caption = '(43) 3338-2831'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLLabel2: TRLLabel
+          Left = 480
+          Height = 19
+          Top = 8
+          Width = 39
+          Caption = 'Data'
+        end
+        object RLDBText5: TRLDBText
+          Left = 440
+          Height = 23
+          Top = 32
+          Width = 134
+          DataField = 'DATAPEDIDO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          Font.Color = clBlack
+          Font.Height = -20
+          Font.Name = 'Arial'
+          ParentFont = False
+        end
+        object RLLabel3: TRLLabel
+          Left = 626
+          Height = 19
+          Top = 8
+          Width = 86
+          Caption = 'Pedido No.'
+        end
+        object RLDBText6: TRLDBText
+          Left = 600
+          Height = 23
+          Top = 32
+          Width = 104
+          DataField = 'NUMEROPEDIDO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          Font.Color = clBlack
+          Font.Height = -20
+          Font.Name = 'Arial'
+          ParentFont = False
+        end
+      end
+      object rlpRepresentada: TRLPanel
+        Left = 1
+        Height = 200
+        Top = 73
+        Width = 714
+        Align = faTop
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = False
+        Borders.DrawRight = False
+        Borders.DrawBottom = True
+        object RLDBText7: TRLDBText
+          Left = 8
+          Height = 19
+          Top = 24
+          Width = 52
+          DataField = 'NOME'
+          DataSource = dtmSolution.dtsRepresentada
+        end
+        object RLLabel4: TRLLabel
+          Left = 9
+          Height = 19
+          Top = 3
+          Width = 114
+          Caption = 'Representada'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLLabel5: TRLLabel
+          Left = 416
+          Height = 19
+          Top = 7
+          Width = 81
+          Caption = 'Vendedor'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText8: TRLDBText
+          Left = 417
+          Height = 19
+          Top = 24
+          Width = 52
+          DataField = 'NOME'
+          DataSource = dtmSolution.dtsVendedor
+        end
+        object RLLabel6: TRLLabel
+          Left = 9
+          Height = 19
+          Top = 47
+          Width = 134
+          Caption = 'Nome do Cliente'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText9: TRLDBText
+          Left = 9
+          Height = 19
+          Top = 72
+          Width = 119
+          DataField = 'RAZAOSOCIAL'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel7: TRLLabel
+          Left = 416
+          Height = 19
+          Top = 47
+          Width = 100
+          Caption = 'Cod.Fabrica'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText10: TRLDBText
+          Left = 417
+          Height = 19
+          Top = 72
+          Width = 112
+          DataField = 'CODFABRICA'
+          DataSource = dtmSolution.dtsPedidoCorpo
+        end
+        object RLLabel8: TRLLabel
+          Left = 584
+          Height = 19
+          Top = 47
+          Width = 68
+          Caption = 'Contato'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText11: TRLDBText
+          Left = 584
+          Height = 19
+          Top = 72
+          Width = 81
+          DataField = 'CONTATO'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel9: TRLLabel
+          Left = 9
+          Height = 19
+          Top = 96
+          Width = 49
+          Caption = 'CNPJ'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText12: TRLDBText
+          Left = 9
+          Height = 19
+          Top = 121
+          Width = 41
+          DataField = 'CGC'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel10: TRLLabel
+          Left = 264
+          Height = 19
+          Top = 96
+          Width = 110
+          Caption = 'Insc.Estadual'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText13: TRLDBText
+          Left = 264
+          Height = 19
+          Top = 121
+          Width = 180
+          DataField = 'INSCRICAOESTADUAL'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLDBText14: TRLDBText
+          Left = 456
+          Height = 19
+          Top = 121
+          Width = 49
+          DataField = 'FONE'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel11: TRLLabel
+          Left = 456
+          Height = 19
+          Top = 96
+          Width = 44
+          Caption = 'Fone'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLLabel12: TRLLabel
+          Left = 8
+          Height = 19
+          Top = 152
+          Width = 52
+          Caption = 'E-Mail'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText15: TRLDBText
+          Left = 8
+          Height = 19
+          Top = 177
+          Width = 54
+          DataField = 'EMAIL'
+          DataSource = dtmSolution.dtsCliente
+        end
+      end
+      object rlpEndereco: TRLPanel
+        Left = 1
+        Height = 168
+        Top = 273
+        Width = 714
+        Align = faTop
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = False
+        Borders.DrawRight = False
+        Borders.DrawBottom = True
+        Borders.FixedBottom = True
+        object RLLabel13: TRLLabel
+          Left = 9
+          Height = 19
+          Top = 112
+          Width = 161
+          Caption = 'EndereÃ§o CobranÃ§a'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText16: TRLDBText
+          Left = 9
+          Height = 19
+          Top = 88
+          Width = 127
+          DataField = 'ENDERECOENT'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel14: TRLLabel
+          Left = 352
+          Height = 19
+          Top = 112
+          Width = 59
+          Caption = 'Cidade'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText17: TRLDBText
+          Left = 352
+          Height = 19
+          Top = 136
+          Width = 103
+          DataField = 'CIDADECOB'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel15: TRLLabel
+          Left = 576
+          Height = 19
+          Top = 112
+          Width = 27
+          Caption = 'UF'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText18: TRLDBText
+          Left = 576
+          Height = 19
+          Top = 136
+          Width = 61
+          DataField = 'UFCOB'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel16: TRLLabel
+          Left = 624
+          Height = 19
+          Top = 64
+          Width = 39
+          Caption = 'CEP'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText19: TRLDBText
+          Left = 624
+          Height = 19
+          Top = 136
+          Width = 74
+          DataField = 'CEPCOB'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel17: TRLLabel
+          Left = 9
+          Height = 19
+          Top = 64
+          Width = 147
+          Caption = 'EndereÃ§o Entrega'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText20: TRLDBText
+          Left = 9
+          Height = 19
+          Top = 136
+          Width = 131
+          DataField = 'ENDERECOCOB'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel18: TRLLabel
+          Left = 352
+          Height = 19
+          Top = 64
+          Width = 59
+          Caption = 'Cidade'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText21: TRLDBText
+          Left = 352
+          Height = 19
+          Top = 88
+          Width = 99
+          DataField = 'CIDADEENT'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel19: TRLLabel
+          Left = 576
+          Height = 19
+          Top = 64
+          Width = 27
+          Caption = 'UF'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText22: TRLDBText
+          Left = 576
+          Height = 19
+          Top = 88
+          Width = 57
+          DataField = 'UFENT'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel20: TRLLabel
+          Left = 624
+          Height = 19
+          Top = 112
+          Width = 39
+          Caption = 'CEP'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText23: TRLDBText
+          Left = 624
+          Height = 19
+          Top = 88
+          Width = 70
+          DataField = 'CEPENT'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel21: TRLLabel
+          Left = 8
+          Height = 19
+          Top = 16
+          Width = 80
+          Caption = 'EndereÃ§o'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText24: TRLDBText
+          Left = 8
+          Height = 19
+          Top = 40
+          Width = 96
+          DataField = 'ENDERECO'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel22: TRLLabel
+          Left = 352
+          Height = 19
+          Top = 16
+          Width = 59
+          Caption = 'Cidade'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText25: TRLDBText
+          Left = 352
+          Height = 19
+          Top = 40
+          Width = 68
+          DataField = 'CIDADE'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel23: TRLLabel
+          Left = 576
+          Height = 19
+          Top = 16
+          Width = 27
+          Caption = 'UF'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText26: TRLDBText
+          Left = 576
+          Height = 19
+          Top = 40
+          Width = 26
+          DataField = 'UF'
+          DataSource = dtmSolution.dtsCliente
+        end
+        object RLLabel24: TRLLabel
+          Left = 624
+          Height = 19
+          Top = 16
+          Width = 39
+          Caption = 'CEP'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText27: TRLDBText
+          Left = 624
+          Height = 19
+          Top = 40
+          Width = 39
+          DataField = 'CEP'
+          DataSource = dtmSolution.dtsCliente
+        end
+      end
+      object rlpTransportador: TRLPanel
+        Left = 1
+        Height = 64
+        Top = 441
+        Width = 714
+        Align = faTop
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = False
+        Borders.DrawRight = False
+        Borders.DrawBottom = True
+        object RLLabel25: TRLLabel
+          Left = 8
+          Height = 19
+          Top = 8
+          Width = 119
+          Caption = 'Transportador'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText28: TRLDBText
+          Left = 8
+          Height = 19
+          Top = 32
+          Width = 52
+          DataField = 'NOME'
+          DataSource = dtmSolution.dtsTransportador
+        end
+        object RLLabel26: TRLLabel
+          Left = 352
+          Height = 19
+          Top = 8
+          Width = 44
+          Caption = 'Fone'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText29: TRLDBText
+          Left = 352
+          Height = 19
+          Top = 32
+          Width = 49
+          DataField = 'FONE'
+          DataSource = dtmSolution.dtsTransportador
+          DisplayMask = '(00)0000-0000;0;_'
+        end
+      end
+      object rlpPagamento: TRLPanel
+        Left = 1
+        Height = 104
+        Top = 505
+        Width = 714
+        Align = faTop
+        object RLLabel27: TRLLabel
+          Left = 8
+          Height = 19
+          Top = 8
+          Width = 176
+          Caption = 'DescriÃ§Ã£o Pagamento'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText30: TRLDBText
+          Left = 8
+          Height = 19
+          Top = 32
+          Width = 203
+          DataField = 'DESCRICAOPAGAMENTO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+        end
+        object RLLabel28: TRLLabel
+          Left = 352
+          Height = 19
+          Top = 8
+          Width = 142
+          Caption = 'Prazo de Entrega'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText31: TRLDBText
+          Left = 352
+          Height = 19
+          Top = 32
+          Width = 135
+          DataField = 'PRAZOENTREGA'
+          DataSource = dtmSolution.dtsPedidoCorpo
+        end
+        object RLLabel36: TRLLabel
+          Left = 8
+          Height = 19
+          Top = 56
+          Width = 136
+          Caption = 'Total Mercadoria'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText38: TRLDBText
+          Left = -18
+          Height = 19
+          Top = 80
+          Width = 164
+          Alignment = taRightJustify
+          DataField = 'TOTALMERCADORIA'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          DisplayMask = '0.00'
+        end
+        object RLLabel37: TRLLabel
+          Left = 248
+          Height = 19
+          Top = 61
+          Width = 68
+          Caption = 'Total IPI'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText39: TRLDBText
+          Left = 240
+          Height = 19
+          Top = 80
+          Width = 76
+          Alignment = taRightJustify
+          DataField = 'TOTALIPI'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          DisplayMask = '0.00'
+        end
+        object RLLabel38: TRLLabel
+          Left = 399
+          Height = 19
+          Top = 56
+          Width = 103
+          Caption = 'Total Pedido'
+          Font.Color = clBlack
+          Font.Height = -17
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object RLDBText40: TRLDBText
+          Left = 384
+          Height = 19
+          Top = 80
+          Width = 118
+          Alignment = taRightJustify
+          DataField = 'TOTALPEDIDO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          DisplayMask = '0.00'
+        end
+      end
+    end
+    object RLBand2: TRLBand
+      Left = 39
+      Height = 28
+      Top = 711
+      Width = 716
+      AutoExpand = False
+      Borders.Sides = sdCustom
+      Borders.DrawLeft = True
+      Borders.DrawTop = False
+      Borders.DrawRight = True
+      Borders.DrawBottom = False
+      Font.Color = clBlack
+      Font.Height = -10
+      Font.Name = 'Arial'
+      ParentFont = False
+      object RLDBText3: TRLDBText
+        Left = 1
+        Height = 10
+        Top = 6
+        Width = 60
+        AutoSize = False
+        DataField = 'CODPRODUTO'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+      object RLDBText4: TRLDBText
+        Left = 67
+        Height = 10
+        Top = 6
+        Width = 198
+        AutoSize = False
+        DataField = 'ITEM'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+      object RLDBText32: TRLDBText
+        Left = 272
+        Height = 16
+        Top = 6
+        Width = 64
+        Alignment = taRightJustify
+        AutoSize = False
+        DataField = 'QUANTIDADE'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+      object RLDBText33: TRLDBText
+        Left = 347
+        Height = 16
+        Top = 6
+        Width = 65
+        Alignment = taRightJustify
+        AutoSize = False
+        DataField = 'VALOR'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+      object RLDBText34: TRLDBText
+        Left = 423
+        Height = 16
+        Top = 6
+        Width = 94
+        AutoSize = False
+        DataField = 'DESCONTO'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+      object RLDBText35: TRLDBText
+        Left = 525
+        Height = 16
+        Top = 6
+        Width = 72
+        Alignment = taRightJustify
+        AutoSize = False
+        DataField = 'VAL_UNIT'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+      object RLDBText36: TRLDBText
+        Left = 603
+        Height = 16
+        Top = 6
+        Width = 79
+        Alignment = taRightJustify
+        AutoSize = False
+        DataField = 'TOTAL'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+      object RLDBText37: TRLDBText
+        Left = 691
+        Height = 16
+        Top = 6
+        Width = 19
+        AutoSize = False
+        DataField = 'IPI'
+        DataSource = dtmSolution.dtsPedidoItens
+      end
+    end
+    object RLBand3: TRLBand
+      Left = 39
+      Height = 56
+      Top = 655
+      Width = 716
+      BandType = btColumnHeader
+      Borders.Sides = sdCustom
+      Borders.DrawLeft = True
+      Borders.DrawTop = True
+      Borders.DrawRight = True
+      Borders.DrawBottom = True
+      Color = clSilver
+      ParentColor = False
+      Transparent = False
+      object RLLabel29: TRLLabel
+        Left = 8
+        Height = 16
+        Top = 32
+        Width = 49
+        Caption = 'Produto'
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        ParentFont = False
+        Transparent = False
+      end
+      object RLLabel30: TRLLabel
+        Left = 266
+        Height = 16
+        Top = 33
+        Width = 70
+        Caption = 'Quantidade'
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        ParentFont = False
+        Transparent = False
+      end
+      object RLLabel31: TRLLabel
+        Left = 378
+        Height = 16
+        Top = 33
+        Width = 34
+        Caption = 'Valor'
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        ParentFont = False
+        Transparent = False
+      end
+      object RLLabel32: TRLLabel
+        Left = 425
+        Height = 16
+        Top = 32
+        Width = 59
+        Caption = 'Desconto'
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        ParentFont = False
+        Transparent = False
+      end
+      object RLLabel33: TRLLabel
+        Left = 562
+        Height = 16
+        Top = 32
+        Width = 34
+        Caption = 'Valor'
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        ParentFont = False
+        Transparent = False
+      end
+      object RLLabel34: TRLLabel
+        Left = 623
+        Height = 16
+        Top = 31
+        Width = 55
+        Caption = 'Val.Total'
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        ParentFont = False
+        Transparent = False
+      end
+      object RLLabel35: TRLLabel
+        Left = 687
+        Height = 16
+        Top = 31
+        Width = 19
+        Caption = 'IPI'
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        ParentFont = False
+        Transparent = False
+      end
+      object RLLabel39: TRLLabel
+        Left = 8
+        Height = 19
+        Top = 7
+        Width = 72
+        Caption = 'N.Pedido'
+        Transparent = False
+      end
+      object RLDBText42: TRLDBText
+        Left = 89
+        Height = 19
+        Top = 7
+        Width = 137
+        DataField = 'NUMEROPEDIDO'
+        DataSource = dtmSolution.dtsPedidoCorpo
+        Transparent = False
+      end
+      object RLDBText43: TRLDBText
+        Left = 265
+        Height = 19
+        Top = 4
+        Width = 119
+        DataField = 'RAZAOSOCIAL'
+        DataSource = dtmSolution.dtsCliente
+        Transparent = False
+      end
+    end
+    object RLBand4: TRLBand
+      Left = 39
+      Height = 111
+      Top = 739
+      Width = 716
+      BandType = btSummary
+      Borders.Sides = sdCustom
+      Borders.DrawLeft = True
+      Borders.DrawTop = True
+      Borders.DrawRight = True
+      Borders.DrawBottom = True
+      object RLDBText41: TRLDBText
+        Left = 17
+        Height = 19
+        Top = 16
+        Width = 48
+        DataField = 'OBS1'
+        DataSource = dtmSolution.dtsPedidoCorpo
+      end
+    end
+  end
+  object RLPDFFilter1: TRLPDFFilter
+    DocumentInfo.Creator = 'FortesReport Community Edition v4.0.0.1 \251 Copyright © 1999-2021 Fortes Informática'
+    DisplayName = 'Documento PDF'
+    Left = 709
+    Top = 15
+  end
+end

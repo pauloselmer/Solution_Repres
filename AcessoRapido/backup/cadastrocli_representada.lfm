@@ -1,0 +1,194 @@
+inherited frmCadastroCli_Representada: TfrmCadastroCli_Representada
+  Height = 729
+  Caption = 'Cadastro Cliente - Representada'
+  ClientHeight = 729
+  WindowState = wsNormal
+  OnShow = FormShow
+  inherited pnControle: TPanel
+    inherited btIncluir: TJvXPButton
+      OnClick = btIncluirClick
+    end
+    inherited btAlterar: TJvXPButton
+      OnClick = btAlterarClick
+    end
+  end
+  inherited pnCampos: TPanel
+    Height = 682
+    ClientHeight = 682
+    inline frmHelpRepresentada1: TfrmHelpRepresentada[0]
+      Left = 64
+      Top = 24
+    end
+    inline frmHelpVendedor1: TfrmHelpVendedor[1]
+      Left = 64
+      Top = 80
+      Width = 616
+      ClientWidth = 616
+      TabOrder = 1
+    end
+    object Label1: TLabel[2]
+      Left = 64
+      Height = 18
+      Top = 200
+      Width = 86
+      Caption = 'Desconto 1'
+    end
+    object DBEdit1: TDBEdit[3]
+      Left = 64
+      Height = 26
+      Top = 224
+      Width = 206
+      DataField = 'DESCONTO1'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 2
+    end
+    object Label2: TLabel[4]
+      Left = 64
+      Height = 18
+      Top = 264
+      Width = 86
+      Caption = 'Desconto 2'
+    end
+    object DBEdit2: TDBEdit[5]
+      Left = 64
+      Height = 26
+      Top = 288
+      Width = 206
+      DataField = 'DESCONTO2'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 3
+    end
+    object Label3: TLabel[6]
+      Left = 64
+      Height = 18
+      Top = 328
+      Width = 86
+      Caption = 'Desconto 3'
+    end
+    object DBEdit3: TDBEdit[7]
+      Left = 64
+      Height = 26
+      Top = 352
+      Width = 206
+      DataField = 'DESCONTO3'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 4
+    end
+    object Label4: TLabel[8]
+      Left = 64
+      Height = 18
+      Top = 392
+      Width = 86
+      Caption = 'Desconto 4'
+    end
+    object DBEdit4: TDBEdit[9]
+      Left = 64
+      Height = 26
+      Top = 416
+      Width = 206
+      DataField = 'DESCONTO4'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 5
+    end
+    object Label5: TLabel[10]
+      Left = 64
+      Height = 18
+      Top = 456
+      Width = 86
+      Caption = 'Desconto 5'
+    end
+    object DBEdit5: TDBEdit[11]
+      Left = 64
+      Height = 26
+      Top = 480
+      Width = 206
+      DataField = 'DESCONTO5'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 6
+    end
+    object Label6: TLabel[12]
+      Left = 64
+      Height = 18
+      Top = 520
+      Width = 88
+      Caption = 'Objetivo R$'
+    end
+    object DBEdit6: TDBEdit[13]
+      Left = 64
+      Height = 26
+      Top = 544
+      Width = 206
+      DataField = 'OBJETIVO'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 7
+    end
+    object Label7: TLabel[14]
+      Left = 64
+      Height = 18
+      Top = 584
+      Width = 111
+      Caption = 'Objetivo Peças'
+    end
+    object DBEdit7: TDBEdit[15]
+      Left = 64
+      Height = 26
+      Top = 608
+      Width = 206
+      DataField = 'OBJETIVOPECAS'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 8
+    end
+    object Label8: TLabel[16]
+      Left = 64
+      Height = 18
+      Top = 144
+      Width = 187
+      Caption = 'Código do Cliente na Rep'
+    end
+    object DBEdit8: TDBEdit[17]
+      Left = 64
+      Height = 26
+      Top = 168
+      Width = 206
+      DataField = 'CODCLI_REPRESENTADA'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 0
+      TabOrder = 9
+    end
+  end
+  inherited pnConsulta: TPanel
+    Height = 682
+    ClientHeight = 682
+    inherited pnPesquisa: TPanel
+      Height = 103
+      ClientHeight = 103
+      inherited edPesquisa: TEdit
+        Left = 16
+        Top = 32
+        Width = 16
+      end
+      inherited btPesquisa: TJvXPButton
+        Left = 704
+        Top = 32
+        OnClick = btPesquisaClick
+      end
+      inline frmHelpCliente1: TfrmHelpCliente[2]
+        Left = 64
+        Top = 16
+        TabOrder = 2
+      end
+    end
+    inherited DBGrid1: TDBGrid
+      Height = 577
+      Top = 104
+      DataSource = dtmSolution.dtsCli_Representada
+    end
+  end
+end

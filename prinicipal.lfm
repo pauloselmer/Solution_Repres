@@ -1,0 +1,59 @@
+object frmPrincipal: TfrmPrincipal
+  Left = 352
+  Height = 588
+  Top = 32
+  Width = 904
+  Caption = 'Sistema Representação'
+  DesignTimePPI = 120
+  Menu = MainMenu1
+  object MainMenu1: TMainMenu
+    Left = 27
+    Top = 94
+    object MenuItem1: TMenuItem
+      Caption = 'Cadastros'
+      object MenuItem2: TMenuItem
+        Caption = 'Clientes'
+        OnClick = MenuItem2Click
+      end
+      object MenuItem3: TMenuItem
+        Caption = 'Produtos'
+      end
+      object MenuItem4: TMenuItem
+        Caption = 'Represerntada'
+      end
+      object MenuItem5: TMenuItem
+        Caption = 'Vendedor'
+      end
+      object MenuItem6: TMenuItem
+        Caption = 'Grupo Subgrupo'
+      end
+      object MenuItem7: TMenuItem
+        Caption = 'Região'
+      end
+      object MenuItem8: TMenuItem
+        Caption = 'Cidade'
+      end
+      object MenuItem9: TMenuItem
+        Caption = 'Transportador'
+      end
+      object MenuItem10: TMenuItem
+        Caption = 'Atividade'
+      end
+    end
+    object MenuItem11: TMenuItem
+      Caption = 'Movimento'
+      object MenuItem12: TMenuItem
+        Caption = 'Pedido'
+      end
+    end
+    object MenuItem13: TMenuItem
+      Caption = 'Consulta'
+    end
+    object MenuItem14: TMenuItem
+      Caption = 'Relatório'
+    end
+    object MenuItem15: TMenuItem
+      Caption = 'Utilitário'
+    end
+  end
+end

@@ -1,0 +1,171 @@
+object frmHelp: TfrmHelp
+  Left = 317
+  Height = 596
+  Top = 140
+  Width = 1154
+  Caption = 'Consulta'
+  ClientHeight = 596
+  ClientWidth = 1154
+  Color = clSilver
+  DesignTimePPI = 120
+  Font.CharSet = ANSI_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -15
+  Font.Name = 'Verdana'
+  FormStyle = fsStayOnTop
+  KeyPreview = True
+  Position = poScreenCenter
+  OnClose = FormClose
+  OnKeyPress = FormKeyPress
+  OnShow = FormShow
+  object dbgHelp: TDBGrid
+    Left = 0
+    Height = 495
+    Top = 101
+    Width = 1154
+    Align = alClient
+    Color = clWindow
+    Columns = <>
+    DataSource = dtsHelp
+    Options = [dgTitles, dgIndicator, dgColumnResize, dgColLines, dgRowLines, dgTabs, dgRowSelect, dgAlwaysShowSelection, dgConfirmDelete, dgCancelOnExit]
+    ReadOnly = True
+    TabOrder = 0
+    TitleFont.CharSet = ANSI_CHARSET
+    TitleFont.Color = clWindowText
+    TitleFont.Height = -15
+    TitleFont.Name = 'Verdana'
+    OnDblClick = dbgHelpDblClick
+    OnKeyDown = dbgHelpKeyDown
+  end
+  object ToolBar1: TToolBar
+    Cursor = crHandPoint
+    Left = 0
+    Height = 55
+    Top = 0
+    Width = 1154
+    ButtonHeight = 49
+    ButtonWidth = 86
+    Color = clMoneyGreen
+    DragCursor = crHourGlass
+    EdgeBorders = [ebTop, ebBottom]
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -20
+    Font.Name = 'Verdana'
+    Images = ImageList1
+    ParentColor = False
+    ParentFont = False
+    ShowCaptions = True
+    TabOrder = 1
+    object tbConfirmar: TToolButton
+      Left = 1
+      Hint = 'Confirmar'
+      Top = 2
+      Caption = '&Confirma'
+      ImageIndex = 0
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = tbConfirmarClick
+    end
+    object tbCancelar: TToolButton
+      Left = 102
+      Hint = 'Cancelar'
+      Top = 2
+      Caption = 'cance&Lar'
+      ImageIndex = 3
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = tbCancelarClick
+    end
+  end
+  object Panel1: TPanel
+    Left = 0
+    Height = 46
+    Top = 55
+    Width = 1154
+    Align = alTop
+    ClientHeight = 46
+    ClientWidth = 1154
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -20
+    Font.Name = 'Verdana'
+    ParentBackground = False
+    ParentFont = False
+    TabOrder = 2
+    object Label1: TLabel
+      Left = 9
+      Height = 25
+      Top = 16
+      Width = 169
+      Caption = 'Chave de Acesso'
+    end
+    object edProcuraHelp: TEdit
+      Left = 184
+      Height = 33
+      Top = 6
+      Width = 408
+      CharCase = ecUppercase
+      TabOrder = 0
+      OnChange = edProcuraHelpChange
+      OnEnter = edProcuraHelpEnter
+    end
+    object cbxOrdemHelp: TComboBox
+      Left = 904
+      Height = 33
+      Top = 8
+      Width = 201
+      ItemHeight = 25
+      TabOrder = 1
+      TabStop = False
+      OnChange = cbxOrdemHelpChange
+    end
+    object Label2: TLabel
+      Left = 712
+      Height = 25
+      Top = 16
+      Width = 174
+      Caption = 'Ordem de Acesso'
+    end
+  end
+  object dtsHelp: TDataSource
+    DataSet = qryHelp
+    Left = 10
+    Top = 380
+  end
+  object qryHelp: TZQuery
+    Connection = dtmSolution.dbSolution
+    Params = <>
+    Left = 80
+    Top = 376
+  end
+  object ImageList1: TImageList
+    Left = 652
+    Top = 66
+    Bitmap = {
+      4C7A020000001000000010000000B10200000000000078DAA5935D68526118C7
+      152F828A58342A58175D54D0C7C576D18576A120EA0191DAAC9DE8631FEAD964
+      1332D34D22AA9930329D6CD934116A5D6628B5DDB48B085AB00D0A325AB0D868
+      6AC5E883185144C4D3FB1C8E723C7BCFD9A0037FDE73DEE7FF7BCECB79FE47A5
+      FAFF4BAD56AB58966DCAE7F3E15C2E17A589D406388E3BA0D16856F1C8CEBF2A
+      ACDC8C0DC28D4888AAD4500416DECC7DD1E97487A43CE91F46D6F134018E67A3
+      54B99E2460ECD60864B3D9470CC3EC159F83F0F148F41A95E3A652102F8CF3F7
+      17FC1CA4AF87F973E8F5FAC6B578D754121EBF7F090F1766F867EB6033980306
+      181EB808B1586C54CA3B89C73B7D4760533C3BBE38CBF7A9F0A6A00142FDBD90
+      4EA7EFE3A717F3DDCF6FC38B8FF330FC7A0226093B4158A7C0AE8747CFF9E9BB
+      F07679897FAF985D2F8FEA22E790B24A3C6623158FF033929B5FDB64142C5718
+      2A8FB9C2998C2546C0E773F2EF918A11581A8F59C05C613670BE38A38A572A73
+      BF01862EF7413C1EBF57E12B17E60ACF81F30D057BA942B63033FB4BABD59E94
+      E618CF81B922D9486632990734E17B0576C35ABFA582565D9BEB9A8C7DA17780
+      AB5C43394F7DC3718BF76A09F69B4A802BAD07EED13CF50D768BE752110E5A3E
+      5485CFE21E782FE7216A75078BD068FD5423DC13EA46857A2B69BF91AC1C1728
+      C2E1A3CB35B2752CF292EEA31719648523F23D1CBE22E8EC9F15851E09AB12F7
+      683B57043DFB8D2AACC9B0D51E3B773B929DFEAF603CFDBD46B887350596FFCE
+      A77A4AC0B4AF508535B97C60065877096CCE1F8A428FB4C7AE7D01EB89AE12B4
+      74FFAC91F5EC122FE93E7AC5F9B1BBCAC07A7ED7A8C55982BAED262FF1F5E0BD
+      B48E4C253FC73ACB70C6FBA72A7CDEBAC3EC21ED3755E642F388F3636B2F4387
+      FF2FE02A626B662BF6D0F263689EA3B1D51E5843CF966D47DCB4FC10ED519A2F
+      CDF30FD1732E06
+    }
+  end
+end

@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="win64"/>
+    <Units>
+      <Unit>
+        <Filename Value="Solution.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="47" Y="32"/>
+        <UsageCount Value="204"/>
+      </Unit>
+      <Unit>
+        <Filename Value="principal.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmPrincipal"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="20"/>
+        <TopLine Value="194"/>
+        <CursorPos X="59" Y="103"/>
+        <UsageCount Value="204"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datamodule.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="dtmSolution"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="DataModule"/>
+        <UnitName Value="DataModule"/>
+        <EditorIndex Value="23"/>
+        <TopLine Value="126"/>
+        <CursorPos X="39" Y="155"/>
+        <UsageCount Value="204"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastropadrao.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroPadrao"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="75"/>
+        <CursorPos Y="132"/>
+        <UsageCount Value="204"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrovendedor.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroVendedor"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroVendedor"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="58"/>
+        <CursorPos Y="81"/>
+        <UsageCount Value="203"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrotransportador.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroTransportador"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="28"/>
+        <CursorPos X="8" Y="65"/>
+        <UsageCount Value="200"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrotipocliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroTipoCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <TopLine Value="15"/>
+        <CursorPos Y="52"/>
+        <UsageCount Value="224"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastroatividade.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroAtividade"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="15"/>
+        <CursorPos Y="52"/>
+        <UsageCount Value="223"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrogrupo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroGrupo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="cadastroGrupo"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="16"/>
+        <CursorPos Y="52"/>
+        <UsageCount Value="221"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastroregiao.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroRegiao"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroRegiao"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="20"/>
+        <CursorPos Y="52"/>
+        <UsageCount Value="220"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrorepresentada.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroRepresentada"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroRepresentada"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="47"/>
+        <CursorPos Y="85"/>
+        <UsageCount Value="219"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastroproduto.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroProduto"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroProduto"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="40"/>
+        <CursorPos X="8" Y="60"/>
+        <UsageCount Value="217"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_transportador.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpTransportador"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Transportador"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos Y="6"/>
+        <UsageCount Value="216"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_cidade.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpCidade"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="Help_Cidade"/>
+        <EditorIndex Value="18"/>
+        <TopLine Value="37"/>
+        <CursorPos X="32" Y="8"/>
+        <UsageCount Value="214"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_representada.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpRepresentada"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Representada"/>
+        <EditorIndex Value="15"/>
+        <CursorPos X="40" Y="44"/>
+        <UsageCount Value="214"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="help.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelp"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="56"/>
+        <CursorPos Y="113"/>
+        <UsageCount Value="212"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_grupo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpGrupo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Grupo"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="19"/>
+        <CursorPos X="43" Y="60"/>
+        <UsageCount Value="209"/>
+      </Unit>
+      <Unit>
+        <Filename Value="pedido.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmPedido"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="394"/>
+        <CursorPos X="33" Y="473"/>
+        <UsageCount Value="242"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_produtos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpProdutos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Produtos"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="44" Y="9"/>
+        <UsageCount Value="237"/>
+      </Unit>
+      <Unit>
+        <Filename Value="impressaopedido.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmImpressaoPedido"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="ImpressaoPedido"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="122"/>
+        <CursorPos Y="137"/>
+        <UsageCount Value="280"/>
+      </Unit>
+      <Unit>
+        <Filename Value="senha.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmSenha"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="24"/>
+        <TopLine Value="44"/>
+        <CursorPos X="24" Y="63"/>
+        <UsageCount Value="238"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_cliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <EditorIndex Value="11"/>
+        <TopLine Value="34"/>
+        <CursorPos X="82" Y="47"/>
+        <UsageCount Value="214"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_vendedor.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpVendedor"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <EditorIndex Value="16"/>
+        <TopLine Value="26"/>
+        <CursorPos X="39" Y="44"/>
+        <UsageCount Value="226"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="relanalisemensalpedidos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmRelAnaliseMensalPedidos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="RelAnaliseMensalPedidos"/>
+        <EditorIndex Value="9"/>
+        <TopLine Value="843"/>
+        <CursorPos X="45" Y="866"/>
+        <UsageCount Value="224"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_tipocliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpTipoCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <EditorIndex Value="13"/>
+        <TopLine Value="43"/>
+        <CursorPos X="43" Y="60"/>
+        <UsageCount Value="231"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_regiao.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpRegiao"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <EditorIndex Value="14"/>
+        <TopLine Value="40"/>
+        <CursorPos X="33" Y="77"/>
+        <UsageCount Value="231"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_atividade.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpAtividade"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="32"/>
+        <CursorPos X="56" Y="60"/>
+        <UsageCount Value="275"/>
+      </Unit>
+      <Unit>
+        <Filename Value="relacaopedidos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmRelacaoPedidos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="10"/>
+        <TopLine Value="530"/>
+        <CursorPos X="3" Y="559"/>
+        <UsageCount Value="205"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="exporta.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmExporta"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="135"/>
+        <CursorPos Y="166"/>
+        <UsageCount Value="241"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrocliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="7"/>
+        <TopLine Value="129"/>
+        <CursorPos Y="156"/>
+        <UsageCount Value="278"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\cadastrocli_representada.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroCli_Representada"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="cadastroCli_Representada"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="58"/>
+        <CursorPos X="87" Y="79"/>
+        <UsageCount Value="325"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\Users\paulo\AppData\Local\lazarus\onlinepackagemanager\packages\zeosdbo\src\component\ZAbstractRODataset.pas"/>
+        <EditorIndex Value="19"/>
+        <TopLine Value="3975"/>
+        <CursorPos Y="3996"/>
+        <UsageCount Value="107"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Delphi"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\customform.inc"/>
+        <EditorIndex Value="21"/>
+        <TopLine Value="3059"/>
+        <CursorPos Y="3078"/>
+        <UsageCount Value="161"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\Users\paulo\AppData\Local\lazarus\onlinepackagemanager\packages\zeosdbo\src\dbc\ZDbcFirebirdInterbase.pas"/>
+        <EditorIndex Value="17"/>
+        <TopLine Value="2021"/>
+        <CursorPos Y="2042"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Delphi"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\sysutils\osutilsh.inc"/>
+        <EditorIndex Value="12"/>
+        <CursorPos X="32" Y="28"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\control.inc"/>
+        <EditorIndex Value="25"/>
+        <TopLine Value="2827"/>
+        <CursorPos Y="2846"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\lclmessageglue.pas"/>
+        <UnitName Value="LCLMessageGlue"/>
+        <EditorIndex Value="26"/>
+        <TopLine Value="99"/>
+        <CursorPos Y="118"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\include\application.inc"/>
+        <EditorIndex Value="22"/>
+        <TopLine Value="363"/>
+        <CursorPos Y="383"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="172" Column="39" TopLine="143"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="171" Column="39" TopLine="142"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="170" Column="39" TopLine="141"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="169" Column="39" TopLine="140"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="168" Column="39" TopLine="139"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="167" Column="39" TopLine="138"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="166" Column="39" TopLine="137"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="165" Column="39" TopLine="136"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="164" Column="39" TopLine="135"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="163" Column="39" TopLine="134"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="162" Column="39" TopLine="133"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="161" Column="39" TopLine="132"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="160" Column="39" TopLine="131"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="159" Column="39" TopLine="130"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="158" Column="39" TopLine="129"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="157" Column="39" TopLine="128"/>
+      </Position>
+      <Position>
+        <Filename Value="datamodule.pas"/>
+        <Caret Line="156" Column="39" TopLine="127"/>
+      </Position>
+      <Position>
+        <Filename Value="relanalisemensalpedidos.pas"/>
+        <Caret Line="867" TopLine="843"/>
+      </Position>
+      <Position>
+        <Filename Value="relacaopedidos.pas"/>
+        <Caret Line="271" TopLine="238"/>
+      </Position>
+      <Position>
+        <Filename Value="relacaopedidos.pas"/>
+        <Caret Line="559" Column="3" TopLine="237"/>
+      </Position>
+      <Position>
+        <Filename Value="relacaopedidos.pas"/>
+        <Caret Line="558" Column="3" TopLine="529"/>
+      </Position>
+      <Position>
+        <Filename Value="senha.pas"/>
+        <Caret Line="81" Column="24" TopLine="47"/>
+      </Position>
+      <Position>
+        <Filename Value="senha.pas"/>
+        <Caret Line="80" Column="24" TopLine="46"/>
+      </Position>
+      <Position>
+        <Filename Value="senha.pas"/>
+        <Caret Line="79" Column="24" TopLine="45"/>
+      </Position>
+      <Position>
+        <Filename Value="senha.pas"/>
+        <Caret Line="71" Column="23" TopLine="45"/>
+      </Position>
+      <Position>
+        <Filename Value="C:\lazarus\lcl\include\control.inc"/>
+        <Caret Line="2846" TopLine="2827"/>
+      </Position>
+      <Position>
+        <Filename Value="C:\lazarus\lcl\lclmessageglue.pas"/>
+        <Caret Line="118" TopLine="99"/>
+      </Position>
+      <Position>
+        <Filename Value="C:\lazarus\lcl\include\customform.inc"/>
+        <Caret Line="3040" TopLine="3021"/>
+      </Position>
+      <Position>
+        <Filename Value="C:\lazarus\lcl\include\customform.inc"/>
+        <Caret Line="3078" TopLine="3059"/>
+      </Position>
+      <Position>
+        <Filename Value="senha.pas"/>
+        <Caret Line="82" Column="12" TopLine="55"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

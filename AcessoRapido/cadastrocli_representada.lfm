@@ -1,0 +1,354 @@
+inherited frmCadastroCli_Representada: TfrmCadastroCli_Representada
+  Height = 729
+  Caption = 'Cadastro Cliente - Representada'
+  ClientHeight = 729
+  WindowState = wsNormal
+  OnShow = FormShow
+  inherited pnControle: TPanel
+    inherited btIncluir: TJvXPButton
+      OnClick = btIncluirClick
+    end
+    inherited btAlterar: TJvXPButton
+      OnClick = btAlterarClick
+    end
+  end
+  inherited pnCampos: TPanel
+    Height = 682
+    ClientHeight = 682
+    inline frmHelpRepresentada1: TfrmHelpRepresentada[0]
+      Left = 64
+      Top = 24
+    end
+    inline frmHelpVendedor1: TfrmHelpVendedor[1]
+      Left = 64
+      Top = 80
+      Width = 616
+      ClientWidth = 616
+      TabOrder = 1
+    end
+    object Label1: TLabel[2]
+      Left = 64
+      Height = 18
+      Top = 200
+      Width = 86
+      Caption = 'Desconto 1'
+    end
+    object DBEdit1: TDBEdit[3]
+      Left = 64
+      Height = 26
+      Top = 224
+      Width = 206
+      DataField = 'DESCONTO1'
+      DataSource = dtmSolution.dtsCli_Representada
+      Alignment = taRightJustify
+      MaxLength = 0
+      TabOrder = 2
+    end
+    object Label2: TLabel[4]
+      Left = 64
+      Height = 18
+      Top = 264
+      Width = 86
+      Caption = 'Desconto 2'
+    end
+    object DBEdit2: TDBEdit[5]
+      Left = 64
+      Height = 26
+      Top = 288
+      Width = 206
+      DataField = 'DESCONTO2'
+      DataSource = dtmSolution.dtsCli_Representada
+      Alignment = taRightJustify
+      MaxLength = 0
+      TabOrder = 3
+    end
+    object Label3: TLabel[6]
+      Left = 64
+      Height = 18
+      Top = 328
+      Width = 86
+      Caption = 'Desconto 3'
+    end
+    object DBEdit3: TDBEdit[7]
+      Left = 64
+      Height = 26
+      Top = 352
+      Width = 206
+      DataField = 'DESCONTO3'
+      DataSource = dtmSolution.dtsCli_Representada
+      Alignment = taRightJustify
+      MaxLength = 0
+      TabOrder = 4
+    end
+    object Label4: TLabel[8]
+      Left = 64
+      Height = 18
+      Top = 392
+      Width = 86
+      Caption = 'Desconto 4'
+    end
+    object DBEdit4: TDBEdit[9]
+      Left = 64
+      Height = 26
+      Top = 416
+      Width = 206
+      DataField = 'DESCONTO4'
+      DataSource = dtmSolution.dtsCli_Representada
+      Alignment = taRightJustify
+      MaxLength = 0
+      TabOrder = 5
+    end
+    object Label5: TLabel[10]
+      Left = 64
+      Height = 18
+      Top = 456
+      Width = 86
+      Caption = 'Desconto 5'
+    end
+    object DBEdit5: TDBEdit[11]
+      Left = 64
+      Height = 26
+      Top = 480
+      Width = 206
+      DataField = 'DESCONTO5'
+      DataSource = dtmSolution.dtsCli_Representada
+      Alignment = taRightJustify
+      MaxLength = 0
+      TabOrder = 6
+    end
+    object Label6: TLabel[12]
+      Left = 64
+      Height = 18
+      Top = 520
+      Width = 88
+      Caption = 'Objetivo R$'
+    end
+    object DBEdit6: TDBEdit[13]
+      Left = 64
+      Height = 26
+      Top = 544
+      Width = 206
+      DataField = 'OBJETIVO'
+      DataSource = dtmSolution.dtsCli_Representada
+      Alignment = taRightJustify
+      MaxLength = 0
+      TabOrder = 7
+    end
+    object Label7: TLabel[14]
+      Left = 64
+      Height = 18
+      Top = 584
+      Width = 111
+      Caption = 'Objetivo Peças'
+    end
+    object DBEdit7: TDBEdit[15]
+      Left = 64
+      Height = 26
+      Top = 608
+      Width = 206
+      DataField = 'OBJETIVOPECAS'
+      DataSource = dtmSolution.dtsCli_Representada
+      Alignment = taRightJustify
+      MaxLength = 0
+      TabOrder = 8
+    end
+    object Label8: TLabel[16]
+      Left = 64
+      Height = 18
+      Top = 144
+      Width = 187
+      Caption = 'Código do Cliente na Rep'
+    end
+    object DBEdit8: TDBEdit[17]
+      Left = 64
+      Height = 26
+      Top = 168
+      Width = 206
+      DataField = 'CODCLI_REPRESENTADA'
+      DataSource = dtmSolution.dtsCli_Representada
+      MaxLength = 10
+      TabOrder = 9
+    end
+  end
+  inherited pnConsulta: TPanel
+    Height = 682
+    ClientHeight = 682
+    inherited pnPesquisa: TPanel
+      Height = 103
+      ClientHeight = 103
+      inherited edPesquisa: TEdit
+        Left = 16
+        Top = 32
+        Width = 16
+      end
+      inherited btPesquisa: TJvXPButton
+        Left = 704
+        Top = 32
+        OnClick = btPesquisaClick
+      end
+      inline frmHelpCliente1: TfrmHelpCliente[2]
+        Left = 64
+        Top = 16
+        TabOrder = 2
+      end
+    end
+    inherited DBGrid1: TDBGrid
+      Height = 577
+      Top = 104
+      Columns = <      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODREPRESENTADA'
+          FieldName = 'CODREPRESENTADA'
+        end      
+        item
+          PickList.Strings = (
+            'C. C. PAVANI PLASTICOS EIRELI - ME'
+            'CABORSTORM'
+            'CEFIRO COMERCIO DE IMP E EXPORTAÇÃO LTDA'
+            'CHONG REEN - OUROFIX COM DE IMPORTAÇÃO'
+            'COFORJA CORRENTES E ACESS.  BRASIL LTDA'
+            'CONTITECH - HIDRAULICAS - CONTITECH'
+            'CONTITECH BRASIL EMISSAO DE NOTA COMISSA'
+            'CONTITECH CORR AGRICOLA - DISTRIB'
+            'CONTITECH CORREIA BRASIL - DISTRIB'
+            'CONTITECH CORREIA PS - DISTRIB'
+            'CONTITECH CORREIA SINCR -DISTRIB'
+            'CONTITECH EXPORTAÇÃO'
+            'CONTITECH MANG BORRACHA - DISTRIB'
+            'CONTITECH MANG CPU'
+            'CONTITECH MANG PVC - DISTRIB'
+            'CSL  FIOS E CABOS ELETRICOS'
+            'EO - CHONG REEN'
+            'EO - CORREIAS - CONTITECH'
+            'EO - GABITEC - EQUIPAMENTO ORIGINAL'
+            'EO - LEVORIN'
+            'EO - MANG BORRACHA - CONTITECH'
+            'EO - MANG PVC - CONTITECH'
+            'EO - MANG. HIDRAULICA - CONTITECH'
+            'EO - NOVEX  LDA -  CANAL 6101001'
+            'EO - NOVEX CTBA - CANAL 6101001'
+            'EO - RODCAR CTBA'
+            'EO - STU'
+            'EO - SUPRENS - EQUIP ORIGINAL'
+            'EO - THECNO R - CTBA-6101001'
+            'EO - THECNORODAS - LDA'
+            'EO- FUNDIBEL'
+            'FB PNEU LTDA'
+            'FUNDIBEL IND E COM LTDA'
+            'GABITEC - ATACADO'
+            'GABITEC - EXPORTAÇÃO'
+            'GABITEC IND E COM DE METAIS'
+            'IMPLAVI IND E COM DE IMPL AVICOLAS '
+            'IPARANA EXP. DE EQUIP. IND. LTDA PP '
+            'JACTOIL DO BRASIL EQUIP LUBRIF LTDA - EP'
+            'LEVORIN - ATACADO'
+            'LEVORIN PNEUS LTDA '
+            'MACLOREN - EXPORTA€AO'
+            'MACLOREN MAQS P/ AGRICULTURA '
+            'MEGAFORT IND E COM DE PEÇAS AGRIC EIRELI'
+            'NEW FORT INDUSTRIA E COMERCIO    '
+            'NIBRA IND. PREGOS '
+            'NOVEX - CTBA  (REV) CANAL 6101002'
+            'NOVEX - VENDA EQUIP EXPORTAÇÃO'
+            'NOVEX LDA (REV) - CANAL 6101002'
+            'NOVEX-CTBA C0NS -CANAL 6101003'
+            'NOVEX-LDA  CONS. - CANAL 6101003'
+            'OURO FLEX - FIOS E CABOS'
+            'PIKILUB'
+            'RCG INDÚSTRIA METALÚRGICA  LTDA'
+            'REPRES PAVANI - CTBA'
+            'REPRESENTAÇÕES COM. PAVANI LTDA'
+            'RODCAR  ARAMADOS - CTBA'
+            'RODCAR - CONSUMO - CTBA'
+            'RODCAR - REVENDA - CTBA'
+            'SIMAGRI IND E COM DE PEÇAS E IMPLEM AGRI'
+            'SINCOM IMP E EXP LTDA'
+            'STU INDUSTRIA DE COMPONENTES E PECAS L'
+            'SUPRENS - METALURGICA SUPRENS LTDA'
+            'SUPRENS EXPORTAÇÃO'
+            'SVOLTA   CARRETAS E EQUIPAMENTOS'
+            'THECNO - CONSUMO - LDA - 6101003'
+            'THECNO - CONSUMO -CTBA -6101003'
+            'THECNO - REVENDA - LDA - 6101002'
+            'THECNO - REVENDA -CTBA-6101002'
+            'UCELO DO BRASIL'
+          )
+          Title.Caption = 'NOMEREPRESENTDA'
+          FieldName = 'NOMEREPRESENTDA'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODVENDEDOR'
+          FieldName = 'CODVENDEDOR'
+        end      
+        item
+          PickList.Strings = (
+            'VALTER PAVANI'
+            'RAISSA - AUX DE VENDAS'
+            'CLAUDIA CIEIRA DA ROSA'
+            'GISELI ALMEIDA'
+            'EVA CORREA'
+            'JEFFERSON MEDEIROS'
+            'PEDRO RENATO CHEZINI'
+            'JAQUELINE - AUX. VENDAS'
+            'CLIENTES INATIVOS (PASTA)'
+            'REPRESENTACOES COM PAVANI - LDA'
+            'KARINA PAVANI'
+            'GIOVANNA TOFFANI - AUX VENDAS'
+            'MEIRE - AUX. VENDAS'
+            'REPRESENTAÇÕES COM PAVANI -CTBA'
+            'TORTOLA-C A TORTOLA REPRES.'
+            'EDUARDO LUIZ CINTRA'
+            'AUX VENDAS - RICARDO ELIAS'
+            'MIRELLA CHIEFFI - AUX VENDAS'
+            'LUAN CESAR - AUXILIAR VENDAS'
+            'EMILY SANTIAGO'
+          )
+          Title.Caption = 'NOMEVENDEDOR'
+          FieldName = 'NOMEVENDEDOR'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODCLI_REPRESENTADA'
+          FieldName = 'CODCLI_REPRESENTADA'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'DESCONTO1'
+          FieldName = 'DESCONTO1'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'DESCONTO2'
+          FieldName = 'DESCONTO2'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'DESCONTO3'
+          FieldName = 'DESCONTO3'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'DESCONTO4'
+          FieldName = 'DESCONTO4'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'DESCONTO5'
+          FieldName = 'DESCONTO5'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'OBJETIVO'
+          FieldName = 'OBJETIVO'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'OBJETIVOPECAS'
+          FieldName = 'OBJETIVOPECAS'
+        end>
+      DataSource = dtmSolution.dtsCli_Representada
+    end
+  end
+end

@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectOptions>
+    <Version Value="12"/>
+    <PathDelim Value="\"/>
+    <General>
+      <SessionStorage Value="InProjectDir"/>
+      <Title Value="Solution"/>
+      <Scaled Value="True"/>
+      <ResourceType Value="res"/>
+      <UseXPManifest Value="True"/>
+      <XPManifest>
+        <DpiAware Value="True"/>
+      </XPManifest>
+      <Icon Value="0"/>
+    </General>
+    <BuildModes>
+      <Item Name="Default" Default="True"/>
+      <Item Name="win64">
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="Solution"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <OtherUnitFiles Value="$(ProjOutDir);AcessoRapido"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <CodeGeneration>
+            <TargetCPU Value="x86_64"/>
+            <TargetOS Value="win64"/>
+            <Optimizations>
+              <OptimizationLevel Value="2"/>
+            </Optimizations>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <DebugInfoType Value="dsDwarf3"/>
+            </Debugging>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+        </CompilerOptions>
+      </Item>
+    </BuildModes>
+    <PublishOptions>
+      <Version Value="2"/>
+      <UseFileFilters Value="True"/>
+    </PublishOptions>
+    <RunParams>
+      <FormatVersion Value="2"/>
+    </RunParams>
+    <RequiredPackages>
+      <Item>
+        <PackageName Value="DateTimeCtrlsDsgn"/>
+      </Item>
+      <Item>
+        <PackageName Value="DateTimeCtrls"/>
+      </Item>
+      <Item>
+        <PackageName Value="TDI"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvNetLazR"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvNetLazD"/>
+      </Item>
+      <Item>
+        <PackageName Value="lazreport"/>
+      </Item>
+      <Item>
+        <PackageName Value="frce"/>
+      </Item>
+      <Item>
+        <PackageName Value="LazControls"/>
+      </Item>
+      <Item>
+        <PackageName Value="LazControlDsgn"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvDBLazR"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvDBLazD"/>
+      </Item>
+      <Item>
+        <PackageName Value="rxnew"/>
+      </Item>
+      <Item>
+        <PackageName Value="FCL"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvPageCompsR"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvPageCompsD"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvCustomLazR"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvCustomLazD"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvXPCtrlsLazR"/>
+      </Item>
+      <Item>
+        <PackageName Value="JvXPCtrlsLazD"/>
+      </Item>
+      <Item>
+        <PackageName Value="zcomponentdesign"/>
+      </Item>
+      <Item>
+        <PackageName Value="zcomponent"/>
+      </Item>
+      <Item>
+        <PackageName Value="LCL"/>
+      </Item>
+    </RequiredPackages>
+    <Units>
+      <Unit>
+        <Filename Value="Solution.lpr"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="principal.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmPrincipal"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datamodule.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="dtmSolution"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="DataModule"/>
+        <UnitName Value="DataModule"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastropadrao.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroPadrao"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrovendedor.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroVendedor"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroVendedor"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrotransportador.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroTransportador"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrotipocliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroTipoCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastroatividade.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroAtividade"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrogrupo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroGrupo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="cadastroGrupo"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastroregiao.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroRegiao"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroRegiao"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrorepresentada.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroRepresentada"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroRepresentada"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastroproduto.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroProduto"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="CadastroProduto"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_transportador.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpTransportador"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Transportador"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_cidade.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpCidade"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="Help_Cidade"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_representada.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpRepresentada"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Representada"/>
+      </Unit>
+      <Unit>
+        <Filename Value="help.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelp"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_grupo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpGrupo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Grupo"/>
+      </Unit>
+      <Unit>
+        <Filename Value="pedido.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmPedido"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_produtos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpProdutos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+        <UnitName Value="help_Produtos"/>
+      </Unit>
+      <Unit>
+        <Filename Value="impressaopedido.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmImpressaoPedido"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="ImpressaoPedido"/>
+      </Unit>
+      <Unit>
+        <Filename Value="senha.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmSenha"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_cliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_vendedor.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpVendedor"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+      </Unit>
+      <Unit>
+        <Filename Value="relanalisemensalpedidos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmRelAnaliseMensalPedidos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="RelAnaliseMensalPedidos"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_tipocliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpTipoCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_regiao.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpRegiao"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\help_atividade.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHelpAtividade"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Frame"/>
+      </Unit>
+      <Unit>
+        <Filename Value="relacaopedidos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmRelacaoPedidos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="exporta.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmExporta"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cadastrocliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="AcessoRapido\cadastrocli_representada.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmCadastroCli_Representada"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="cadastroCli_Representada"/>
+      </Unit>
+    </Units>
+  </ProjectOptions>
+  <CompilerOptions>
+    <Version Value="11"/>
+    <PathDelim Value="\"/>
+    <Target>
+      <Filename Value="Solution"/>
+    </Target>
+    <SearchPaths>
+      <IncludeFiles Value="$(ProjOutDir)"/>
+      <OtherUnitFiles Value="AcessoRapido"/>
+      <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+    </SearchPaths>
+    <CodeGeneration>
+      <TargetCPU Value="x86_64"/>
+      <TargetOS Value="win64"/>
+    </CodeGeneration>
+    <Linking>
+      <Debugging>
+        <DebugInfoType Value="dsDwarf3"/>
+      </Debugging>
+      <Options>
+        <Win32>
+          <GraphicApplication Value="True"/>
+        </Win32>
+      </Options>
+    </Linking>
+  </CompilerOptions>
+  <Debugging>
+    <Exceptions>
+      <Item>
+        <Name Value="EAbort"/>
+      </Item>
+      <Item>
+        <Name Value="ECodetoolError"/>
+      </Item>
+      <Item>
+        <Name Value="EFOpenError"/>
+      </Item>
+    </Exceptions>
+  </Debugging>
+</CONFIG>

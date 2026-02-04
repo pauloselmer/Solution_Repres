@@ -1,0 +1,1268 @@
+inherited frmPedido: TfrmPedido
+  Height = 725
+  Width = 1609
+  Caption = 'Pedido '
+  ClientHeight = 725
+  ClientWidth = 1609
+  Font.Height = -20
+  WindowState = wsNormal
+  OnShow = FormShow
+  inherited pnCampos: TPanel[0]
+    Height = 669
+    Top = 56
+    Width = 1609
+    ClientHeight = 669
+    ClientWidth = 1609
+    ParentFont = True
+    object PageControl1: TPageControl[0]
+      Left = 1
+      Height = 667
+      Top = 1
+      Width = 1607
+      ActivePage = TabSheet2
+      Align = alClient
+      TabIndex = 1
+      TabOrder = 0
+      object TabSheet1: TTabSheet
+        Caption = 'Corpo do Pedido    '
+        ClientHeight = 629
+        ClientWidth = 1599
+        object dbedDataPedido: TDBDateEdit
+          Left = 224
+          Height = 33
+          Top = 48
+          Width = 168
+          CalendarDisplaySettings = [dsShowHeadings, dsShowDayNames]
+          DateOrder = doNone
+          ButtonWidth = 29
+          NumGlyphs = 1
+          MaxLength = 0
+          TabOrder = 1
+          DataField = 'DATAPEDIDO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+        end
+        object Label1: TLabel
+          Left = 43
+          Height = 25
+          Top = 25
+          Width = 120
+          Caption = 'Num.Pedido'
+        end
+        object dbedNumeroPedido: TDBEdit
+          Left = 43
+          Height = 33
+          Top = 48
+          Width = 149
+          DataField = 'NUMEROPEDIDO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          ReadOnly = True
+          MaxLength = 10
+          TabOrder = 0
+          TabStop = False
+          OnExit = dbedNumeroPedidoExit
+        end
+        object Label2: TLabel
+          Left = 224
+          Height = 25
+          Top = 25
+          Width = 120
+          Caption = 'Data Pedido'
+        end
+        object DBEdit2: TDBEdit
+          Left = 416
+          Height = 33
+          Top = 48
+          Width = 160
+          DataField = 'ORDEMCOMPRA'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          MaxLength = 10
+          TabOrder = 2
+        end
+        object Label3: TLabel
+          Left = 416
+          Height = 25
+          Top = 25
+          Width = 146
+          Caption = 'OrdemCompra'
+        end
+        object DBEdit3: TDBEdit
+          Left = 600
+          Height = 33
+          Top = 47
+          Width = 160
+          DataField = 'PEDIDOVENDEDOR'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          MaxLength = 10
+          TabOrder = 3
+        end
+        object Label4: TLabel
+          Left = 600
+          Height = 25
+          Top = 24
+          Width = 168
+          Caption = 'Pedido Vendedor'
+        end
+        inline frmHelpCliente1: TfrmHelpCliente
+          Left = 43
+          Height = 104
+          Top = 96
+          Width = 733
+          ClientHeight = 104
+          ClientWidth = 733
+          TabOrder = 5
+          OnExit = frmHelpCliente1Exit
+          inherited lbNomeCliente: TLabel
+            Width = 167
+            Caption = 'Nome do Cliente'
+          end
+          inherited edCodCliente: TEdit
+            Height = 26
+          end
+        end
+        inline frmHelpVendedor1: TfrmHelpVendedor
+          Left = 43
+          Top = 224
+          Width = 713
+          ClientWidth = 713
+          TabOrder = 7
+          OnExit = frmHelpVendedor1Exit
+          inherited edCodVendedor: TEdit
+            Height = 26
+          end
+        end
+        inline frmHelpRepresentada1: TfrmHelpRepresentada
+          Left = 43
+          Top = 160
+          Width = 701
+          ClientWidth = 701
+          TabOrder = 6
+          OnExit = frmHelpRepresentada1Exit
+          inherited edCodRepresentada: TEdit
+            Height = 26
+          end
+        end
+        inline frmHelpTelevendas: TfrmHelpVendedor
+          Left = 44
+          Top = 296
+          TabOrder = 8
+          OnExit = frmHelpTelevendasExit
+          inherited Label1: TLabel
+            Width = 111
+            Caption = 'Televendas'
+          end
+          inherited lbNomeVendedor: TLabel
+            Width = 207
+            Caption = 'Nome do Televendas'
+          end
+          inherited edCodVendedor: TEdit
+            Height = 26
+          end
+        end
+        inline frmHelpTecnico: TfrmHelpVendedor
+          Left = 43
+          Top = 368
+          TabOrder = 9
+          OnExit = frmHelpTecnicoExit
+          inherited Label1: TLabel
+            Width = 75
+            Caption = 'Técnico'
+          end
+          inherited lbNomeVendedor: TLabel
+            Width = 169
+            Caption = 'Nome do Tecnico'
+          end
+          inherited edCodVendedor: TEdit
+            Height = 26
+          end
+        end
+        inline frmHelpTransportador1: TfrmHelpTransportador
+          Left = 44
+          Top = 440
+          TabOrder = 10
+        end
+        object RxDBComboBox1: TRxDBComboBox
+          Left = 792
+          Height = 33
+          Top = 48
+          Width = 192
+          DataField = 'STATUS_PEDIDO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          EnableValues = False
+          ItemHeight = 25
+          Items.Strings = (
+            'Pedido'
+            'Orcamento'
+          )
+          MaxLength = 0
+          TabOrder = 4
+          Values.Strings = (
+            'Pedido'
+            'Orcamento'
+          )
+        end
+        object Label29: TLabel
+          Left = 912
+          Height = 25
+          Top = 21
+          Width = 72
+          Caption = 'Status '
+        end
+      end
+      object TabSheet2: TTabSheet
+        Caption = 'Itens do Pedido    '
+        ClientHeight = 629
+        ClientWidth = 1599
+        object pnControleProduto: TPanel
+          Left = 0
+          Height = 629
+          Top = 0
+          Width = 176
+          Align = alLeft
+          ClientHeight = 629
+          ClientWidth = 176
+          TabOrder = 1
+          object Panel2: TPanel
+            Left = 1
+            Height = 30
+            Top = 1
+            Width = 174
+            Align = alTop
+            Caption = 'Edição Produto'
+            Color = clHighlight
+            Font.CharSet = ANSI_CHARSET
+            Font.Color = clWhite
+            Font.Height = -20
+            Font.Name = 'Verdana'
+            Font.Pitch = fpVariable
+            Font.Quality = fqDraft
+            ParentBackground = False
+            ParentColor = False
+            ParentFont = False
+            TabOrder = 0
+          end
+          object btIncluirProduto: TJvXPButton
+            Left = 1
+            Height = 48
+            Top = 31
+            Width = 174
+            Caption = 'Incluir'
+            TabOrder = 1
+            Align = alTop
+            Font.CharSet = ANSI_CHARSET
+            Font.Height = -20
+            Font.Name = 'Verdana'
+            Font.Pitch = fpVariable
+            Font.Quality = fqDraft
+            Glyph.Data = {
+              1754506F727461626C654E6574776F726B477261706869639206000089504E47
+              0D0A1A0A0000000D4948445200000020000000200806000000737A7AF4000000
+              1974455874536F6674776172650041646F626520496D616765526561647971C9
+              653C000006344944415458C3AD576B6C145514BE755DB01108FDD11A20962268
+              24081AA28408140B5B5AA02424263C8C457F14D1F868520A281488D02E0F6DDD
+              66A13B6B1750D2B211A42CAFF29287D0DD02BBEDB6B46C9FC2A2A1182C08D120
+              2490E3F966EED2ED762A143BC997CCDC73CE77BE7BEFB98F11E2319F099F8901
+              C9B9222BD92C6A4DEB048590BC5ED0B40D8252360A4ADD206AA79B45D6C44C31
+              40F4D213F5D6E762F854B3A89BF9B5A0F5E593E887AA77C9736509B92F67D291
+              A6F7C975613639BD49A49C798D56943D470BB73D4369EC3B63A3A89BB25C0C07
+              C793263798F2841D890F5CCCA23F1FECA62B770BA9F5EE97D47A6F05B5DCFD82
+              1AEF2CA58B7F2DA6FADB8BA9BAFD133A76690E6D3FFF3AE596F7A30FBE139496
+              CF4236083BB87A9ADC38C52CDA96EF1E4BFFD029BA4E0E0A3E5845EEDF675359
+              E0452AAE3490F5A4A04DA7247E1654EC31D2CE9A17E8706B329D0ABE475B3CA3
+              69F14E41F336B388AF441B381F3B7952AEB85A726E01FD4D07E9B70779E46D9F
+              C7099E5213159D11646328155D61ABD06C8ECAA7697F20995CF53369D5BEBE94
+              B155D0F48DE2EAE388309ACCE2DA16F7DB74EDDE56BA7C7F25ED6F7985AC488C
+              246E41768F068561736B503C1DEDAA4DB63BFD23E870D35C5A7BB01F656C53EB
+              E2DA7F893098D6084766E9306AB965A1E0FD1C2A6B789136A1C720AEEC00BEAD
+              2CC8725A03DE237D427EA5FE783AC42256F348603A52F38443AF26A2C6658891
+              283877700917D92AEEF968DAA443ACC8E4C19B2E0A3D78479BD28D0867CD08DA
+              533753AD89595C98C815B93AFAF0FA0E141E4FA4DA1B4BE87CFB7C2D3948CE76
+              06DA2C3C2A910FDAF4FC4331FB1A4C64778FA245DFF354AC1701E47C983D61A2
+              188CDE1F6D4EA7E63BCBA8D86BD0C8CE75858D090B7404A00D36BD1885E1F01A
+              D5A9C87145A9A3308C733E9CFBA4152227CB39844E5C4AA7336DB3683386FA3C
+              07EBC0C66405153A022A349BBDBB38862B904885271268C1B782A6E6889C502D
+              444FCB1381DC032F91A72D8376058653D1D98E4045260D01B67C1D0168832DDC
+              37BC13782FA98DA7D2AA44FA683B17E33A751AA221202695F771EBC997A9E666
+              2639AA8CAA5ABB57536D65520B175281443E2F2FF3E9AE02D0065BC80F31880D
+              71290C87CF48E54D73289B8B71064F397243402C047CF3D350F2DFC8A4CD50EB
+              D360E55E046FB9E8491FC482035C76868D71B4359D96FDA8EE8E10100B017110
+              602E1F48DEEB1F5311D456B133C37256D0FF7DC0012EBBE48C1010A70A98CE1F
+              2B5D06AABCBA888A7C5280AF1705F81E21001F4B7709AAF835437552AA3558BD
+              BD30055E8DCBCEB0557727800B028571AC653E15D71849F173805F0BB06224B8
+              2E0A24F2794ECD1E9D22F468B6901F62100B0E7081D351DBA5085501B129B9A2
+              F9435E1A4EDF242AAD8F27A5868324F06EF377A08809F3BD3ACBD0ABD9C27D23
+              794AEA3B962172868A3066C2A7221F9B43E1F104DADB9848B6B0C04880B84047
+              00DA60EB2E0E02F630B7E5B8B6112167681946C70C1563B13D629B3CDC38971C
+              753C0DB51CA803882BF0E908F06936BD187081B3BCB1632B46CED04684ED7048
+              6AAEF865115FA37060EC6B3291ED02BFEBC0C664966A9DC3A85AB3E9C6305CCC
+              A9E030E21CC8859CE1C7F2C0E7C7893428C39189A3D3191841B63A268880C2B0
+              724F83B7C38E637E479BA2E30F8E1DCC55C69CD9F238462EE4EC741C33864E5E
+              2A5CB834ACDEDB970EF1709504E27545A0474868F16BC0BB3A623A62C181A107
+              27B89103B93A1DC7F272D09F31860F8976DCE1708D820867038FC44526AB67D2
+              30E0DB267BA86753386607C722B97A25DBAA1E40EDC8217375B9AE1BE4BA1C9F
+              B24EFC81005CA330747B9B4DE468E0C20C68C4803D02A176F8C0D7C531885D2D
+              2FA5E004B7CCD1ED351D17C6418C3759ED0D0C19E6CD5E314AED89AB39914A1A
+              E3D504B606D10968836D0FFBC057E1986C792D07173825F7A36FC6D271FCE46C
+              71004583CAC5F2C11A2EF569098EB6A4D39130A00D36F8C01731880587ECF9A0
+              1EFD1BC8A11A33F855F14ECA5A711964D840B08BA167D8CFC38136D8E0035FC4
+              2056CE795C4F9287D7048A2581F1C6B3B1226DDC42619FB6465CC23E8EC3A413
+              B80D36F8C0173132B6FF93FC9A85AF8E3E72CD62E3182987338931350249D236
+              52FA0E94B151BDF5A76C905B678C3C44E222102B6DD13DE9F1BF2C4283037E82
+              B92F0000000049454E44AE426082
+            }
+            ParentFont = False
+            OnClick = btIncluirProdutoClick
+          end
+          object btAlterarProduto: TJvXPButton
+            Left = 1
+            Height = 48
+            Top = 79
+            Width = 174
+            Caption = 'Alterar'
+            TabOrder = 2
+            Align = alTop
+            Font.CharSet = ANSI_CHARSET
+            Font.Height = -20
+            Font.Name = 'Verdana'
+            Font.Pitch = fpVariable
+            Font.Quality = fqDraft
+            Glyph.Data = {
+              1754506F727461626C654E6574776F726B477261706869636203000089504E47
+              0D0A1A0A0000000D49484452000000230000002308060000001ED9B359000000
+              097048597300000B1300000B1301009A9C180000031449444154789CED986D4F
+              D35014C779E32734F10B98AC20211A01A3C144248021268A0F2F086F8CDA0222
+              431707030414D075EBC6BAB131187B62EB748CB5743131D1083BE41476B7A61D
+              ACEB005F709293253DED3DBFDDFB3FE7F6B6A9E9D2AA9885A5690BCBEC9DA753
+              2C2D5958A65F034339E922C53270EEEE64125A988B006119B038E9E4A930F779
+              1B0C86170CF94D6EBCF130DD7E3BEC170FC0A83D0ACE9C98B8C363AD0A234805
+              4A1065DA0B704505331459360C721ACCCBD0122445099E0617343019A9702D2D
+              CAFB825480B45498A80A339D09C1F0D64A4D7EDBF35E17E459E80BA444193059
+              52DC8376AE3C438F0373594194FF28200824CA57ABC23CDF583425D027C17948
+              897B0A0802BD58FF4A620FF92988E7A5836390625A94AF6B34D3289881C01C6C
+              E78F40D2520186C2CBE50259B5C1D66E5E891DC5E50E5D013702662030AB68A4
+              0432BCF18DC43A3D5608ED64098820C9BD55ABC92C4CAFDF81D34F92BDDA6449
+              0C75E5CF6648CC9E08FE3AB1B4CDC0F4F0D310CB8B24D9EB888BC4DADCEF80FB
+              9922B1F954045A5C4CB22E98667604DA5C63AAE498603CEA8356D71874FBEC2A
+              90371137B9AFD5350ADF8504892D0B31B8E11E3DBDE9E9C1B4B9C760311D81A5
+              74145A5C23CA35ECB8EE1FDBCAE02B99B84A9023510F190FEFFF9CDA24317C06
+              C72BF519C33053C910196C32EE27EBCF67850A211E39CE54793619B0573CEBCB
+              66E01657EE4775C1B4735658CFED90414BD5D1EF9F518158E3BC6A1927623C89
+              E1F377BC939A0E5C97661EF09F207E5CAED8C8B06F5402DAE26BCA4CF4F053CA
+              2F1DE1486C733707F7BC1F3582AF1B86523AEA023628CDD2E052A0C04BADDF99
+              298B15458D7F44AFFA4CC1502CA3544925C85C6A431129565A389753C5702FEA
+              0B38AAB602D330CD2C03B6C49A926C763B4CAA0BBD6BD5468070864ABBF4DDD5
+              0FBAEF3DA661A88A1EA3771DB581CB869B64E91A93E0C8987D6B8EC6C35006FC
+              12863A4B9869036F7A27F94A2E6A1EE62CCC104CBDA7835AECF7BFBFAA77E59A
+              CE4D5D3EE3E7A6C11ABCD3AB3EAED404735E6ED185F9AFCEDA4EFAED457C85A0
+              58BA4F0373694DFA7608377FE9C35DCF56DA0000000049454E44AE426082
+            }
+            ParentFont = False
+            OnClick = btAlterarProdutoClick
+          end
+          object btSalvarProduto: TJvXPButton
+            Left = 1
+            Height = 48
+            Top = 127
+            Width = 174
+            Caption = 'Salvar'
+            TabOrder = 3
+            Align = alTop
+            Font.CharSet = ANSI_CHARSET
+            Font.Height = -20
+            Font.Name = 'Verdana'
+            Font.Pitch = fpVariable
+            Font.Quality = fqDraft
+            Glyph.Data = {
+              1754506F727461626C654E6574776F726B477261706869630505000089504E47
+              0D0A1A0A0000000D49484452000000320000003208060000001E3F88B1000000
+              097048597300000B1300000B1301009A9C18000004B749444154789CED995F4C
+              5B6514C08F184D4CF6E483BE68F08199B8F8E7C92533E9D2F16F2041711B0E86
+              43A89B80980231831246CBDC467C50D1D97551C71F972632836503C69F3821D2
+              11070156137518511C61B04A697BBFA63CEE98F3D17B370AE3CFEDBDB798F424
+              E7A939DF97DF3DE7FB6EF3BB00B188452C228EC5C5C5A7054138CC18AB648C55
+              299982201803814032223E0A6A852008DB19631D8220DC658CA19AE9F3F9E6BD
+              5EAF11111F5214221008EC618CF9D50608CFE9E9E93E447C44C94E481097DB07
+              B1E0D0694CD655A07E9751D17C3DAD1A2D358D3871734A82191F1F6F0780B888
+              41689CC4454FD436F20D0F1C7C1F8BAA8BB1B8BA44D13C5A5186E9491F607AD2
+              31BC3136C1F7A451AEAFAF3F1C114430187C4A3C13D4098228B514E3D94103DA
+              9CEA64C395237820AB06F3734EE1C28297C30C0D0D0D00C0E3B2410441C817BB
+              5198779A77424D08313FBE709C3FB4AB7D237CEF9999993B00B053360863CC24
+              82D09928A929561D82E74F451CA4E9EB2E69BCE6E6E66619634D7EBFFF65391D
+              A91341F858993502711AF87E5FDA2EADB8C9086A7676B67153B759B441CA4BCF
+              60F3F92E6C397F057FE81B96CE0CE5E4E4647F7676F6C35B02A475D48C13B747
+              F0EAEF8D2B7E4B4D59793DEFCBACC191EBBF4A303D3D3D9F461DE4E2581D2EF8
+              FEE56B7BFDF32B3B624AB99755A9A82FCAC2C4E4F73023B5126FFD739BD7B9DD
+              6E5F4242C28EA881DC0F4139FC57C7DA20A65096BD8A893A237E686E966ACD66
+              73EDBA2F4C3540689C3CBE3BF7DEDC537D78CEF9CEC6404C29A87FE36DCC4CAB
+              92EAED767B0B003CA929C84621D604C9CDC53DAF94496B747676B601C0B39A81
+              6C06623D10FD2E6338C8F39A806C164206C80B1181345F2FC75F6EF563FFCD96
+              0D1FECD1A91EB4AD03A139C8B53FBF9316FC79B25D3108CD415A47CDE8F57B56
+              8589044273109BD3806DE3A796C1D03B21FC4C8C6DE04C441DC4E634E0F737EA
+              97C1F805AFEC4E4415C42675667ED93F55399D883A882DAC33A37F77CBEAC496
+              00B1390D7861F8183A5C1FC906D832203685521F035925186316B180FEA86905
+              F2F94081E21D318A0524CFC83B6901527D31475990402090241690012479D6D0
+              7D545588CF7E2CC0F4BA346541C88A9350A602D2986400B3B36AB8773A37F8AE
+              A20067060A7927D68430C904A1202B2E16B9C6FFE006305C0A7051B0D6E64A66
+              AE4C1052FB64C5C542523264001BBFEAC42F1ADAB0E4C8274B405B1D84826418
+              59F1D5BE8D9044FBDF8084228EAC38096572B12214694D0E42CA460B9037F330
+              79778504E27038BEDD2C881864C577865C2C37801CA4284B1390C4BD4558F856
+              BD0462B55ACF02C0FA6EEB4141429916F2781670FF6BC7B93C23EFA42A48CE21
+              FED0BA2E5F933CB04EA72B0580676483901517C76B64F8376E00499EE9F7E52F
+              CD715E8E7279308F7782204EDE27E75C2ED72800E402C063104990151717258D
+              79A2B60933F79A14FF2497BCBB828F93D889A549F004333232CA0140079106DD
+              6664C5C36F32B5D3E3F1042B2B2B4F02C07E00D8064A04A97DB2E26EB75BF5AF
+              BE8220DCA5710A7582209E00A5233E3EFE398BC562B6DBEDDF747777B7F7F6F6
+              7628950E87A3D56AB55A43073B37344ECA74E201111712CAE4625F04809714CC
+              1DA1DB29B2831D8B5880ECF80F068A5271609DDEE80000000049454E44AE4260
+              82
+            }
+            ParentFont = False
+            OnClick = btSalvarProdutoClick
+          end
+          object btExcluirProduto: TJvXPButton
+            Left = 1
+            Height = 48
+            Top = 223
+            Width = 174
+            Caption = 'Excluir'
+            TabOrder = 4
+            Align = alTop
+            Font.CharSet = ANSI_CHARSET
+            Font.Height = -20
+            Font.Name = 'Verdana'
+            Font.Pitch = fpVariable
+            Font.Quality = fqDraft
+            Glyph.Data = {
+              1754506F727461626C654E6574776F726B47726170686963F003000089504E47
+              0D0A1A0A0000000D49484452000000230000002308060000001ED9B359000000
+              097048597300000B1300000B1301009A9C18000003A249444154789CED975F48
+              5B571CC77FEBC6F6D481858DADE0DBC0873D894F631B1414AB49AD754AE29C6E
+              D0C246CBB02D165B6D624C13B59A7618AB83FE59D6B93F42D5B2950DB232D846
+              DDFCD366E994B4ACB135ED9871B9F77AEF39D1B7AEDF714E67A8166712336190
+              2F7C49BE27E77CCFE75EEEE5E61265954101788A736E638C5D370C6366C9F3F3
+              F353AAAAB688DF69A3C439EFE29C231A8D217CEB6EC273D118C4782010384F44
+              4FFCA710AAAA3E1B8FC70B39E786D8DC54D4086B852361735123A6C3F7A069DA
+              E2D0D0509DA2289B33B2318027E3F1F8CB8CB1B739E75ECEF935C6D85FE2C885
+              BFBB3C8177777B100E471216598C2FCD11D6753DA2EBFA678CB1FD86611400D8
+              94120863CCCC188B3E5AAAC4348CFD3C85CFFBBF85D3E6C3CE92266C7BA5FE31
+              9B8A0EE3D0FE3E9CFEF04B09363BFBE732384DD362E1707857D2678473AE8ACD
+              2F0E7E8F8E63FD78A7A61D85AF1F4475651BEADFF7C166F7C3E39DC4E94FFEC0
+              99FED9844516E34DCD7EEC7BCF074B855BAEABAB6E933DA24FF4C66231969B9B
+              BB754D9885858517C5117C73E927EC32DBD0D87811AEE3A3E8FB28B26CE3642D
+              D689F50D0DC3282B392A7B457F696969E59A308B8B8B5BC5E4AFBF1A415DF509
+              7CD07B13DEB377D66D4F4F0896373CB257F4171717D7AC096318C6163179623C
+              840AB30D35D64E1CB0FDB06E9797B965DFD5899084292828A84AEABA8946A397
+              97EE98372D1DB2ECB06B142D9D8144F9A1D611B47A8238D8F2A3CCE253E406C7
+              48628EA32B20D789EF3B77B81277DAE4E4E43522DA9614CCF4F4F4F32B617ACE
+              CEC86BE0887B4CE6CE533765767A82323B3DD76516E32237B9C764EE3933F318
+              4C7E7EFE6E22DA92148CA2289B57C2F49EBB2BCB8FB64FC87CA2EF37998F9DFC
+              5566F129B2181759CC1359AC5B099397975796144816E6DFA464615691928559
+              454A166615295998FF3B4C73DB7218D73F30AE8D84E9F086D07B2E8206C71599
+              5BBB82E8F3DD934FE7874FE971991D5DBF3CFC8BE1B822E71FF786320F73609D
+              4E1B06C0D38CB107E3A353A82A6FCD088C79BB1DA2CF308C07393939DB291569
+              9A7643553554573A515BDB8B3D7B2F60CFBE34BCF7022CD653A82A7740D3E611
+              89442244F45A4A30737373B5E294DEB9FD3B9C2DE7F196B51DD64A77CAAEB1B4
+              C3DEEC933DA2AFBBBBDB4B442F51AA0A0683270DC3B8FFE84B58BAD675FDFEF0
+              F0F01744544244A9BD552EC96EB7170E0E0E7EECF7FB2FA5EB8181814F4D2653
+              3D11BD4A44CFD03AB589887288E88534FD5C262036547F03BFC823A5C447F9BA
+              0000000049454E44AE426082
+            }
+            ParentFont = False
+            OnClick = btExcluirProdutoClick
+          end
+          object btCancelarProduto: TJvXPButton
+            Left = 1
+            Height = 48
+            Top = 175
+            Width = 174
+            Caption = 'Cancelar'
+            TabOrder = 5
+            Align = alTop
+            Font.CharSet = ANSI_CHARSET
+            Font.Height = -20
+            Font.Name = 'Verdana'
+            Font.Pitch = fpVariable
+            Font.Quality = fqDraft
+            Glyph.Data = {
+              1754506F727461626C654E6574776F726B477261706869639802000089504E47
+              0D0A1A0A0000000D49484452000000230000002308060000001ED9B359000000
+              097048597300000B1300000B1301009A9C180000024A49444154789CEDD7CB6E
+              DA401406603F441DF7B2689AA64569520CB6C110441D9250085092281791BC00
+              3BB2990596FC2495FA0A5DA49BA8525A992EABBE44DB18C398BBD8FA546EE42E
+              50197C4322527EC94B5B9F66CEF8CCA1A8FBDCF58CCB15615CAE88417CCBE0A4
+              048E4A82A79747E5F3DAA87C668E4A1518164EEA7E209897EAED88042D366DB6
+              379235572F8FF7CFAA3664543C85E1DE090C73C78A270827210BD266D3D07A9D
+              82E6FAA6A9AF8917DE21F96318E48EA09F3D50FC40F4F54DD0D712A08544530F
+              0917336B641A64903D84FEEE01F433EF6427108393E4FF419A21119A2F6370B3
+              CA9BDA738E27614422647B1F7A993274A5A2EC07A2ADF2A0AD70F06B394C3E1C
+              C3E2A94C82F4B64AD07D53846E7A4FF603B9791A71B4C2D4207F84C890027452
+              79309239C5498D4C427E2FB3EE0EC360F71091209D640E8C44168CD88E325788
+              1DAB588990F80E60611B7054BA0A746BA6A527951011C26DC15C5764329D7401
+              2D04C44E27F9162D04C40E8E67D04240EC382DD61F8FC3EFA979063B3CBE9F1F
+              86BF7EA459B87C30AF2DE2DC413ED111B85AE2E07A89571602F285E1A1C108A0
+              0605C23E21F6E31B841D42BE3F613F9020FF408CE0ED0F8C5DF69A4B3A824810
+              CF2B843D36BD6B9A4324886B90DFFB88CA08B223D0AC2DB3C68920BAAFEA10D4
+              60F8E9373D6BAEB1C6895600D78059209511CC6F8F0877602BFA46AA7A3B4EF8
+              EF352A2DA0699006C33B9B9FF45789AA354E04D1F42641AE20769A2F62B5BFE3
+              C4EDD6F89A285586AF7B86D8D156A2C2CF676C9C0A2056B1CEAC91FBDC85FC01
+              C6210445A29108FE0000000049454E44AE426082
+            }
+            ParentFont = False
+            OnClick = btCancelarProdutoClick
+          end
+        end
+        object pnConsultaProduto: TPanel
+          Left = 176
+          Height = 629
+          Top = 0
+          Width = 1423
+          Align = alClient
+          ClientHeight = 629
+          ClientWidth = 1423
+          TabOrder = 2
+          object DBGrid2: TDBGrid
+            Left = 1
+            Height = 540
+            Top = 88
+            Width = 1421
+            Align = alClient
+            Color = clWindow
+            Columns = <>
+            DataSource = dtmSolution.dtsPedidoItens
+            ReadOnly = True
+            TabOrder = 0
+          end
+          object pnTotalizacaoProduto: TPanel
+            Left = 1
+            Height = 87
+            Top = 1
+            Width = 1421
+            Align = alTop
+            ClientHeight = 87
+            ClientWidth = 1421
+            TabOrder = 1
+            object Label22: TLabel
+              Left = 24
+              Height = 25
+              Top = 8
+              Width = 166
+              Caption = 'Total Mercadoria'
+            end
+            object RxDBCurrEdit2: TRxDBCurrEdit
+              Left = 8
+              Height = 33
+              Top = 33
+              Width = 183
+              Alignment = taRightJustify
+              Enabled = False
+              ReadOnly = True
+              TabOrder = 5
+              TabStop = False
+              DataField = 'TOTALMERCADORIA'
+              DataSource = dtmSolution.dtsPedidoCorpo
+            end
+            object Label23: TLabel
+              Left = 312
+              Height = 25
+              Top = 8
+              Width = 83
+              Caption = 'Total IPI'
+            end
+            object RxDBCurrEdit3: TRxDBCurrEdit
+              Left = 212
+              Height = 33
+              Top = 32
+              Width = 183
+              Alignment = taRightJustify
+              Enabled = False
+              ReadOnly = True
+              TabOrder = 1
+              TabStop = False
+              DataField = 'TOTALIPI'
+              DataSource = dtmSolution.dtsPedidoCorpo
+            end
+            object Label24: TLabel
+              Left = 478
+              Height = 25
+              Top = 8
+              Width = 121
+              Caption = 'Total Pedido'
+            end
+            object RxDBCurrEdit4: TRxDBCurrEdit
+              Left = 416
+              Height = 33
+              Top = 33
+              Width = 183
+              Alignment = taRightJustify
+              Enabled = False
+              ReadOnly = True
+              TabOrder = 0
+              TabStop = False
+              DataField = 'TOTALPEDIDO'
+              DataSource = dtmSolution.dtsPedidoCorpo
+            end
+            object Label25: TLabel
+              Left = 656
+              Height = 25
+              Top = 0
+              Width = 116
+              Caption = '% Empresa'
+            end
+            object DBEdit17: TDBEdit
+              Left = 672
+              Height = 33
+              Top = 32
+              Width = 100
+              DataField = 'COMISSAOREPRESENTACAO'
+              DataSource = dtmSolution.dtsPedidoCorpo
+              ReadOnly = True
+              Alignment = taRightJustify
+              MaxLength = 0
+              TabOrder = 6
+              TabStop = False
+            end
+            object Label26: TLabel
+              Left = 786
+              Height = 25
+              Top = 0
+              Width = 124
+              Caption = '% Vendedor'
+            end
+            object DBEdit18: TDBEdit
+              Left = 810
+              Height = 33
+              Top = 32
+              Width = 100
+              DataField = 'COMISSAOVENDEDOR'
+              DataSource = dtmSolution.dtsPedidoCorpo
+              ReadOnly = True
+              MaxLength = 3
+              TabOrder = 2
+              TabStop = False
+            end
+            object Label27: TLabel
+              Left = 960
+              Height = 25
+              Top = 0
+              Width = 69
+              Caption = '% Tele'
+            end
+            object DBEdit19: TDBEdit
+              Left = 936
+              Height = 33
+              Top = 32
+              Width = 100
+              DataField = 'COMISSAOTELEVENDAS'
+              DataSource = dtmSolution.dtsPedidoCorpo
+              ReadOnly = True
+              Alignment = taRightJustify
+              MaxLength = 0
+              TabOrder = 4
+              TabStop = False
+            end
+            object Label28: TLabel
+              Left = 1055
+              Height = 25
+              Top = 0
+              Width = 104
+              Caption = '% Técnico'
+            end
+            object DBEdit20: TDBEdit
+              Left = 1063
+              Height = 33
+              Top = 32
+              Width = 100
+              DataField = 'COMISSAOTECNICO'
+              DataSource = dtmSolution.dtsPedidoCorpo
+              ReadOnly = True
+              Alignment = taRightJustify
+              MaxLength = 0
+              TabOrder = 3
+              TabStop = False
+            end
+          end
+        end
+        object pnCamposProduto: TPanel
+          Left = 176
+          Height = 629
+          Top = 0
+          Width = 1423
+          Align = alClient
+          ClientHeight = 629
+          ClientWidth = 1423
+          TabOrder = 0
+          object Label5: TLabel
+            Left = 32
+            Height = 25
+            Top = 72
+            Width = 47
+            Caption = 'Item'
+          end
+          inline frmHelpProdutos1: TfrmHelpProdutos
+            Left = 32
+            Top = 16
+            OnEnter = frmHelpProdutos1Enter
+            OnExit = frmHelpProdutos1Exit
+            inherited edCodProduto: TEdit
+              Height = 26
+            end
+          end
+          object Label6: TLabel
+            Left = 88
+            Height = 25
+            Top = 173
+            Width = 116
+            Caption = 'Quantidade'
+          end
+          object Label7: TLabel
+            Left = 664
+            Height = 25
+            Top = 72
+            Width = 64
+            Caption = 'Tabela'
+          end
+          object Label8: TLabel
+            Left = 344
+            Height = 25
+            Top = 173
+            Width = 52
+            Caption = 'Valor'
+          end
+          object Label9: TLabel
+            Left = 416
+            Height = 25
+            Top = 173
+            Width = 60
+            Caption = 'Desc1'
+          end
+          object Label10: TLabel
+            Left = 488
+            Height = 25
+            Top = 173
+            Width = 60
+            Caption = 'Desc2'
+          end
+          object Label11: TLabel
+            Left = 560
+            Height = 25
+            Top = 173
+            Width = 60
+            Caption = 'Desc3'
+          end
+          object Label12: TLabel
+            Left = 635
+            Height = 25
+            Top = 173
+            Width = 60
+            Caption = 'Desc4'
+          end
+          object Label13: TLabel
+            Left = 709
+            Height = 25
+            Top = 173
+            Width = 60
+            Caption = 'Desc5'
+          end
+          object Label14: TLabel
+            Left = 1053
+            Height = 25
+            Top = 173
+            Width = 52
+            Caption = 'Valor'
+          end
+          object Label15: TLabel
+            Left = 1165
+            Height = 25
+            Top = 173
+            Width = 28
+            Caption = 'IPI'
+          end
+          object Label16: TLabel
+            Left = 32
+            Height = 25
+            Top = 272
+            Width = 116
+            Caption = '% Empresa'
+          end
+          object Label18: TLabel
+            Left = 161
+            Height = 25
+            Top = 272
+            Width = 124
+            Caption = '% Vendedor'
+          end
+          object Label19: TLabel
+            Left = 321
+            Height = 25
+            Top = 272
+            Width = 104
+            Caption = '% Técnico'
+          end
+          object Label20: TLabel
+            Left = 491
+            Height = 25
+            Top = 272
+            Width = 69
+            Caption = '% Tele'
+          end
+          object DBEdit4: TDBEdit
+            Left = 32
+            Height = 33
+            Top = 102
+            Width = 600
+            DataField = 'ITEM'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 1
+          end
+          object DBEdit5: TDBEdit
+            Left = 664
+            Height = 33
+            Top = 102
+            Width = 280
+            DataField = 'VALORTABELA'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 2
+          end
+          object RxDBCalcEdit1: TRxDBCalcEdit
+            Left = 32
+            Height = 33
+            Top = 197
+            Width = 184
+            CalculatorLayout = clNormal
+            AsInteger = 0
+            ButtonWidth = 29
+            DialogTop = 0
+            DialogLeft = 0
+            NumGlyphs = 1
+            Enabled = False
+            MaxLength = 0
+            TabOrder = 3
+            Text = 'RxDBCalcEdit1'
+            DataField = 'QUANTIDADE'
+            DataSource = dtmSolution.dtsPedidoItens
+          end
+          object RxDBCurrEdit1: TRxDBCurrEdit
+            Left = 240
+            Height = 33
+            Top = 201
+            Width = 156
+            Alignment = taRightJustify
+            Enabled = False
+            TabOrder = 4
+            DataField = 'VALOR'
+            DataSource = dtmSolution.dtsPedidoItens
+          end
+          object DBEdit6: TDBEdit
+            Left = 407
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'DESCONTO1'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 5
+          end
+          object DBEdit7: TDBEdit
+            Left = 480
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'DESCONTO2'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 6
+          end
+          object DBEdit8: TDBEdit
+            Left = 555
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'DESCONTO3'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 7
+          end
+          object DBEdit9: TDBEdit
+            Left = 629
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'DESCONTO4'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 8
+          end
+          object DBEdit10: TDBEdit
+            Left = 704
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'DESCONTO5'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 9
+          end
+          object DBEdit12: TDBEdit
+            Left = 32
+            Height = 33
+            Top = 304
+            Width = 116
+            DataField = 'COMISSAOREPRESENTACAO'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 14
+          end
+          object DBEdit13: TDBEdit
+            Left = 169
+            Height = 33
+            Top = 304
+            Width = 116
+            DataField = 'COMISSAOVENDEDOR'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 15
+          end
+          object DBEdit14: TDBEdit
+            Left = 309
+            Height = 33
+            Top = 304
+            Width = 116
+            DataField = 'COMISSAOTECNICO'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 16
+          end
+          object DBEdit15: TDBEdit
+            Left = 448
+            Height = 33
+            Top = 304
+            Width = 116
+            DataField = 'COMISSAOTELEVENDAS'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 17
+          end
+          object DBEdit21: TDBEdit
+            Left = 928
+            Height = 33
+            Top = 200
+            Width = 180
+            DataField = 'VAL_UNIT'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 12
+          end
+          object DBEdit11: TDBEdit
+            Left = 1128
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'IPI'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 13
+          end
+          object Label30: TLabel
+            Left = 782
+            Height = 25
+            Top = 173
+            Width = 60
+            Caption = 'Desc6'
+          end
+          object DBEdit22: TDBEdit
+            Left = 776
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'DESCONTO6'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 10
+          end
+          object Label31: TLabel
+            Left = 856
+            Height = 25
+            Top = 173
+            Width = 60
+            Caption = 'Desc7'
+          end
+          object DBEdit23: TDBEdit
+            Left = 850
+            Height = 33
+            Top = 201
+            Width = 68
+            DataField = 'DESCONTO7'
+            DataSource = dtmSolution.dtsPedidoItens
+            MaxLength = 0
+            TabOrder = 11
+          end
+        end
+      end
+      object TabSheet3: TTabSheet
+        Caption = 'Totalizador do Pedido   '
+        ClientHeight = 629
+        ClientWidth = 1599
+        object Label17: TLabel
+          Left = 56
+          Height = 25
+          Top = 32
+          Width = 246
+          Caption = 'Descrição do Pagamento'
+        end
+        object DBEdit16: TDBEdit
+          Left = 56
+          Height = 33
+          Top = 56
+          Width = 656
+          DataField = 'DESCRICAOPAGAMENTO'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          MaxLength = 40
+          TabOrder = 0
+        end
+        object DBMemo1: TDBMemo
+          Left = 56
+          Height = 113
+          Top = 144
+          Width = 656
+          DataField = 'OBS1'
+          DataSource = dtmSolution.dtsPedidoCorpo
+          TabOrder = 1
+        end
+        object Label21: TLabel
+          Left = 56
+          Height = 25
+          Top = 112
+          Width = 127
+          Caption = 'Observações'
+        end
+      end
+    end
+  end
+  inherited pnControle: TPanel[1]
+    Height = 56
+    Width = 1609
+    ClientHeight = 56
+    ClientWidth = 1609
+    inherited btIncluir: TJvXPButton
+      Height = 54
+      Width = 159
+      Font.Height = -20
+      OnClick = btIncluirClick
+    end
+    inherited btSair: TJvXPButton
+      Left = 796
+      Height = 54
+      Width = 159
+      Font.Height = -20
+    end
+    inherited btExcluir: TJvXPButton
+      Left = 478
+      Height = 54
+      Width = 159
+      Font.Height = -20
+    end
+    inherited btAlterar: TJvXPButton
+      Left = 160
+      Height = 54
+      Width = 159
+      Font.Height = -20
+      OnClick = btAlterarClick
+    end
+    inherited btCancelar: TJvXPButton
+      Left = 637
+      Height = 54
+      Width = 159
+      Font.Height = -20
+      OnClick = btCancelarClick
+    end
+    inherited btSalvar: TJvXPButton
+      Left = 319
+      Height = 54
+      Width = 159
+      Font.Height = -20
+      OnClick = btSalvarClick
+    end
+    object btImprimir: TJvXPButton[6]
+      Left = 955
+      Height = 54
+      Top = 1
+      Width = 159
+      Caption = 'Imprimir'
+      TabOrder = 6
+      Align = alLeft
+      Font.CharSet = ANSI_CHARSET
+      Font.Height = -20
+      Font.Name = 'Verdana'
+      Font.Pitch = fpVariable
+      Font.Quality = fqDraft
+      Glyph.Data = {
+        1754506F727461626C654E6574776F726B477261706869633608000089504E47
+        0D0A1A0A0000000D4948445200000020000000200806000000737A7AF4000007
+        FD4944415478DAD557694C545916FEA04A40855243DC0617DA0D1CD33A2EA332
+        DAD149464D14505C706B5B063B6ADCC6A5D31315E288E9C646144654407452B1
+        655A4387C5163176449A1954FC81A02260586495BDAC82DA973BE7DC50A8187A
+        324B77D2E7E5CB7D3CEAD5F9CE39DF3DE7167EC9E6460821FC8AE0829FD9949E
+        9E9EB7636262C4A143871C8B162D2A7773735303D843584818F653933A76FDFA
+        7742AF17C26C16C26A15746F14F7EF3F1049494962EFDEBD62C58A158DD3A64D
+        FB0711BB0AE0CB1E72A184C584DF103E6092FF0DCB614B9604D5A9D5373C954A
+        40A18084F3DE095757F498404B4B0BDADADA241E3F7E8CC8C848ADD1683C02E0
+        E2BF23E0D20307DED8D6D8D86FD441411BFA38EFFF9EC9306EDDCAC68E1D3BD0
+        D8D8F81D807042BBEB8F383E4468F6F1F1310E1830209D52F9F5A0418352017C
+        3265CA7C7477A3175D5D8CFEEFF57AE0CE9D3C848686223F3F1FA3468DFA1080
+        F4DD1F8173B366CD8A7DFAF4E90862ECF6E99E4F431A5A1A3EEEECEC0CBD76ED
+        DAEF5253236CA74EFDC95158980783C14E6027FD13A9AB6BA7C8C3B172E54ADC
+        BB770FCDCDCD2CD8CEFE08844F9F3E7D576E6E2E180DAE0D08FB4B183ADD3AF1
+        DAE5B532785DB0C7DFBFB9A28C8B3B4CE22B25221F5BA3A2FEE8C8CA5293A397
+        309B99CCBBD93976EC730861C7DAB56B71E6CC99360057083602947D05A6542A
+        4F5194E8E8E840CAAD14ECFBDB3EE86C3AB8D0657158A0B56931583118AAE12A
+        C5CE5D3BB16BF72E984D66C7C3870F5150908AACAC46984C4A8C18E10B7FFF59
+        B0DB6D24BC1FE8EF11282F2FC7F3E7CFAF0168443FF6F9D6AD5B055B7878B838
+        7EE7B86834358A7A53BDA83254890A7D8528D7978B327D99448DB14668AC1A61
+        B15B84C3E1104EABAAAA12212121E2C48913DC27C4F0E1C3C5BE7DFB046DCB6E
+        001FA2D7DECFC027DBB66D8356ABC5DDD2BB28F97D094C0E130C768384599861
+        1776900FB8D00E56D0D569ED844AA9C250C550782A3D51555E85A4C424AC59B3
+        86A345666626743A9DCC6869696926804ABC650ABCB10FBCBDBDBF387BF62C6E
+        DCB881CA819508FB4318F476BD44B7BDFB1D74D9BBE46A7018B82CF2335A8316
+        F131F15810B0000A1705020303111010809C9C1C90A061B3D946026823941044
+        5F02C14B972E0DD9B469131212125035BF0AA17EA170D0C54ED899D6AE95D0D9
+        7590B0F5AE9250FA95748C9E3B1A5E3A2F2C58B08023464444042E5EBC889494
+        1450593D0B0A0A02A90F1403A8E84B206CE3C68DF3172F5E8CA8935170D9E802
+        2B5DD33DA7C3E83032B80CD2D16BDB6B686C1A5E7BD1A1EFC0DD8777E1D6E686
+        F095E132E5478F1E952598316306D8860C19020AD285B2EC2984F81680E3ED6D
+        E83765CA14B0D56A6AE1B03890D69686EC8E6CF43587704842EDD676D499EA50
+        6DAC466E662E2C132D08F40F040912A74F9F069773CC983178DBC68F1F8FB973
+        E74E05E0D1B70F8CF5F5F59502CBF93A07FE6A7F34273623A12801EA576A5986
+        BE26E83209135AADADA8AFAD87779337E6CC9E43FDA00ED43D41FD84EBCE84F8
+        7BDF381A3B96A7A5BB731730C6114657565662CE9C39F245F579356A6B6B9172
+        29055997B3703BE0363E5AFE11C6788D91EA67637DF02ED1B66AE1EAE58A00F7
+        00E92C2323031B366C40377522854201EA2DEFAC2A95CADD597ED771E3C619AF
+        5EBD5A959E9EEEFDE8D123EE56FC2512340710191189FB29F771C4E7085ABE6C
+        41E2C1445CFEF632729B7351DC5D8C164B0B348F34500E5362A6CF4CF95E4949
+        09FCFCFCA80B7649500B9759A9AFAF97A4341A8D0980900468DFDBB3B2B240C3
+        06D1D1D192E18B172F9C24245C69942D5BB60CC9F1C9C88FC9C7C18107313276
+        249AFEDC8496D41668FFA985C70F1ED4F9FCA5431A5AEC88EFE55A5151818686
+        06343535F133EE3346672B76A55A99264E9C08EA01686F6F6767B204C1C1C1B8
+        79F326EC76FB3B643C3C3C101414847371E79077210FD1B3A2B1FBB7BB911A9D
+        8A810307A2ACAC0CAC25BD5EEF24C1C387CF049C05FE9B896800582501214497
+        C964424D4D0D9E3C79C2ECB9CBC941C43D61E6CC99AC6626E71493938CCCD6BC
+        79F3B079F366B8BBBBCB67D5D5D5A0D6CBCE99048309C8E7D4A2E5FAF2E5CBE6
+        5E0256ABD56C30185058582847E584091340472ACC9E3D9BB321EB463D1D349E
+        B17FFF7E141717B3237ECEB576AABC17AF5EBDE2209C19E0553E2B2A2A929F25
+        BD814E4395BD25A016D93A75EA54190D0912EBD6AD03CF83C4C444A9E62D5BB6
+        C8B49BCD66A4A5A5C968CF9F3F2FA379F6EC19C2C2C2A06B6D852E3E1E35A41D
+        161CAB9D1D3B49E4E5E5C92674E1C285769AB411008E3B0928A8661914793BA9
+        763261188F554E19A79E53C929E68384C5629167BAB8B8382C5CB890C9F1C946
+        3AF3A34C2D22F24F29CA42121A7D0F678F2366C18182E479708B22DF0A2093A0
+        035B9FA3B38AB08506C867AB57AFF6653D78797961F9F2E5DC5438F51C35A75E
+        8AEDE4C99332D5DBB76F873F89D8FAFDF718B17A35AED3205BB56A15FF4FF691
+        E4E46433B5E5AF00FC95D0F9FED9EF7D1B4AD8494AFF8C8ED6DE0F1E3C009788
+        B729EF083ED5F20E99346912A86F70B648D50688C91AA80C2A14E5153101B91B
+        D46A7527656E2F800C8211FF8131311F729A483537C7C6C60A2A85B874E992A0
+        F4CB75CF9E3D827463A7528903070E08EAFD223B3B5BD08F14410405EDA43A00
+        4B0803F03F9882308F8E5305870F1F162426C10ED7AF5FEFE849E95CC2178452
+        80923079B2205D080065FC9E7CFFFF641E845DD4B0DA491756005104D55BD91A
+        4C08207CD593EE5FFF143FCD5C08BE840DECF0473EE3C6EB2FE627F6BF0019A4
+        B4771BE37DA10000000049454E44AE426082
+      }
+      ParentFont = False
+      Visible = False
+      OnClick = btImprimirClick
+    end
+  end
+  inherited pnConsulta: TPanel[2]
+    Height = 669
+    Top = 56
+    Width = 1609
+    ClientHeight = 669
+    ClientWidth = 1609
+    inherited pnPesquisa: TPanel
+      Width = 1607
+      ClientWidth = 1607
+      ParentFont = True
+      inherited edPesquisa: TEdit
+        Height = 33
+      end
+      inherited btPesquisa: TJvXPButton
+        OnClick = btPesquisaClick
+      end
+    end
+    inherited DBGrid1: TDBGrid
+      Height = 604
+      Width = 1607
+      Columns = <      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'NUMEROPEDIDO'
+          FieldName = 'NUMEROPEDIDO'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'RAZAOSOCIAL'
+          FieldName = 'RAZAOSOCIAL'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'NOMEFANTASIA'
+          FieldName = 'NOMEFANTASIA'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODCLIENTE'
+          FieldName = 'CODCLIENTE'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODVENDEDOR'
+          FieldName = 'CODVENDEDOR'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'NOMEVENDEDOR'
+          FieldName = 'NOMEVENDEDOR'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODREPRESENTADA'
+          FieldName = 'CODREPRESENTADA'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'DATAPEDIDO'
+          FieldName = 'DATAPEDIDO'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODFABRICA'
+          FieldName = 'CODFABRICA'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'PEDIDOVENDEDOR'
+          FieldName = 'PEDIDOVENDEDOR'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'ORDEMCOMPRA'
+          FieldName = 'ORDEMCOMPRA'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'CODUSUARIO'
+          FieldName = 'CODUSUARIO'
+        end      
+        item
+          PickList.Strings = (          )
+          Title.Caption = 'STATUS_PEDIDO'
+          FieldName = 'STATUS_PEDIDO'
+        end>
+      DataSource = dtmSolution.dtsPedidoCorpoProcura
+      ParentFont = True
+      ReadOnly = False
+    end
+  end
+  inherited ZQuery1: TZQuery
+    Left = 1208
+    Top = 128
+  end
+end

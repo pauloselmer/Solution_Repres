@@ -1,0 +1,117 @@
+inherited frmCadastroProduto: TfrmCadastroProduto
+  Height = 626
+  Caption = 'Cadastro Produtos'
+  ClientHeight = 626
+  WindowState = wsNormal
+  OnShow = FormShow
+  inherited pnControle: TPanel
+    inherited btAlterar: TJvXPButton
+      OnClick = btAlterarClick
+    end
+    inherited btSalvar: TJvXPButton
+      OnClick = btSalvarClick
+    end
+  end
+  inherited pnConsulta: TPanel
+    Height = 570
+    ClientHeight = 570
+    inherited pnPesquisa: TPanel
+      inherited btPesquisa: TJvXPButton
+        Top = 13
+        OnClick = btPesquisaClick
+      end
+    end
+    inherited DBGrid1: TDBGrid
+      Height = 505
+      DataSource = dtmSolution.dtsProduto
+    end
+  end
+  inherited pnCampos: TPanel
+    Height = 570
+    ClientHeight = 570
+    object DBEdit1: TDBEdit[0]
+      Left = 88
+      Height = 33
+      Top = 40
+      Width = 228
+      DataField = 'CODPRODUTO'
+      DataSource = dtmSolution.dtsProduto
+      MaxLength = 0
+      TabOrder = 0
+    end
+    object Label1: TLabel[1]
+      Left = 88
+      Height = 25
+      Top = 16
+      Width = 68
+      Caption = 'Código'
+    end
+    object DBEdit2: TDBEdit[2]
+      Left = 88
+      Height = 33
+      Top = 112
+      Width = 516
+      DataField = 'DESCRICAO'
+      DataSource = dtmSolution.dtsProduto
+      MaxLength = 0
+      TabOrder = 1
+    end
+    object Label2: TLabel[3]
+      Left = 88
+      Height = 25
+      Top = 88
+      Width = 96
+      Caption = 'Descrição'
+    end
+    object DBEdit3: TDBEdit[4]
+      Left = 88
+      Height = 33
+      Top = 176
+      Width = 228
+      DataField = 'PRECO'
+      DataSource = dtmSolution.dtsProduto
+      MaxLength = 0
+      TabOrder = 2
+    end
+    object Label3: TLabel[5]
+      Left = 88
+      Height = 25
+      Top = 152
+      Width = 55
+      Caption = 'Preço'
+    end
+    object DBEdit4: TDBEdit[6]
+      Left = 88
+      Height = 33
+      Top = 240
+      Width = 100
+      DataField = 'IPI'
+      DataSource = dtmSolution.dtsProduto
+      MaxLength = 0
+      TabOrder = 3
+    end
+    object Label4: TLabel[7]
+      Left = 88
+      Height = 25
+      Top = 216
+      Width = 28
+      Caption = 'IPI'
+    end
+    inline frmHelpRepresentada1: TfrmHelpRepresentada[8]
+      Left = 88
+      Top = 288
+      TabOrder = 4
+      inherited edCodRepresentada: TEdit
+        ParentFont = False
+      end
+    end
+    inline frmHelpGrupo1: TfrmHelpGrupo[9]
+      Left = 88
+      Top = 368
+      TabOrder = 5
+      inherited edGrupoSubgrupo: TEdit
+        Height = 26
+      end
+    end
+  end
+end

@@ -1,0 +1,284 @@
+inherited frmCadastroRepresentada: TfrmCadastroRepresentada
+  Height = 669
+  Caption = 'Cadastro Representada'
+  ClientHeight = 669
+  OnShow = FormShow
+  inherited pnConsulta: TPanel
+    Height = 613
+    ClientHeight = 613
+    inherited pnPesquisa: TPanel
+      inherited btPesquisa: TJvXPButton
+        OnClick = btPesquisaClick
+      end
+    end
+    inherited DBGrid1: TDBGrid
+      Height = 548
+      DataSource = dtmSolution.dtsRepresentada
+    end
+  end
+  inherited pnCampos: TPanel
+    Height = 613
+    ClientHeight = 613
+    object DBEdit1: TDBEdit[0]
+      Left = 60
+      Height = 33
+      Top = 56
+      Width = 100
+      DataField = 'CODREPRESENTADA'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 0
+    end
+    object Label1: TLabel[1]
+      Left = 60
+      Height = 25
+      Top = 32
+      Width = 68
+      Caption = 'Código'
+    end
+    object Label2: TLabel[2]
+      Left = 60
+      Height = 25
+      Top = 96
+      Width = 58
+      Caption = 'Nome'
+    end
+    object DBEdit2: TDBEdit[3]
+      Left = 60
+      Height = 33
+      Top = 120
+      Width = 468
+      DataField = 'NOME'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 1
+    end
+    object Label3: TLabel[4]
+      Left = 60
+      Height = 25
+      Top = 160
+      Width = 93
+      Caption = 'Endereço'
+    end
+    object DBEdit3: TDBEdit[5]
+      Left = 60
+      Height = 33
+      Top = 184
+      Width = 468
+      DataField = 'ENDERECO'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 2
+    end
+    object Label4: TLabel[6]
+      Left = 60
+      Height = 25
+      Top = 224
+      Width = 62
+      Caption = 'Bairro'
+    end
+    object DBEdit4: TDBEdit[7]
+      Left = 60
+      Height = 33
+      Top = 248
+      Width = 468
+      DataField = 'BAIRRO'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 3
+    end
+    object Label5: TLabel[8]
+      Left = 60
+      Height = 25
+      Top = 288
+      Width = 68
+      Caption = 'Cidade'
+    end
+    object DBEdit5: TDBEdit[9]
+      Left = 60
+      Height = 33
+      Top = 312
+      Width = 468
+      DataField = 'CIDADE'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 4
+    end
+    object Label6: TLabel[10]
+      Left = 60
+      Height = 25
+      Top = 352
+      Width = 67
+      Caption = 'Estado'
+    end
+    object DBEdit6: TDBEdit[11]
+      Left = 60
+      Height = 33
+      Top = 376
+      Width = 100
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 5
+    end
+    object Label7: TLabel[12]
+      Left = 192
+      Height = 25
+      Top = 352
+      Width = 39
+      Caption = 'CEP'
+    end
+    object DBEdit7: TDBEdit[13]
+      Left = 192
+      Height = 33
+      Top = 376
+      Width = 176
+      DataField = 'CEP'
+      DataSource = dtmSolution.dtsRepresentada
+      EditMask = '00000-000;0;_'
+      MaxLength = 9
+      TabOrder = 6
+    end
+    object Label8: TLabel[14]
+      Left = 59
+      Height = 25
+      Top = 424
+      Width = 79
+      Caption = 'Contato'
+    end
+    object DBEdit8: TDBEdit[15]
+      Left = 60
+      Height = 33
+      Top = 448
+      Width = 468
+      DataField = 'CONTATO'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 7
+    end
+    object Label9: TLabel[16]
+      Left = 694
+      Height = 25
+      Top = 96
+      Width = 50
+      Caption = 'CNPJ'
+    end
+    object DBEdit9: TDBEdit[17]
+      Left = 694
+      Height = 33
+      Top = 120
+      Width = 312
+      DataField = 'CGC'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 11
+    end
+    object Label10: TLabel[18]
+      Left = 697
+      Height = 25
+      Top = 161
+      Width = 183
+      Caption = 'Inscrição Estadual'
+    end
+    object DBEdit10: TDBEdit[19]
+      Left = 697
+      Height = 33
+      Top = 185
+      Width = 312
+      DataField = 'INSCRICAOESTADUAL'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 12
+    end
+    object Label11: TLabel[20]
+      Left = 60
+      Height = 25
+      Top = 488
+      Width = 49
+      Caption = 'Fone'
+    end
+    object DBEdit11: TDBEdit[21]
+      Left = 59
+      Height = 33
+      Top = 512
+      Width = 220
+      DataField = 'FONE'
+      DataSource = dtmSolution.dtsRepresentada
+      EditMask = '(00)0000-000;0;_'
+      MaxLength = 12
+      TabOrder = 8
+    end
+    object Label12: TLabel[22]
+      Left = 312
+      Height = 25
+      Top = 488
+      Width = 39
+      Caption = 'FAX'
+    end
+    object DBEdit12: TDBEdit[23]
+      Left = 312
+      Height = 33
+      Top = 512
+      Width = 215
+      DataField = 'FAX'
+      DataSource = dtmSolution.dtsRepresentada
+      EditMask = '(00)0000-0000;0;_'
+      MaxLength = 13
+      TabOrder = 9
+    end
+    object Label13: TLabel[24]
+      Left = 60
+      Height = 25
+      Top = 552
+      Width = 63
+      Caption = 'E-Mail'
+    end
+    object DBEdit13: TDBEdit[25]
+      Left = 60
+      Height = 33
+      Top = 576
+      Width = 468
+      DataField = 'EMAIL'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 10
+    end
+    object Label14: TLabel[26]
+      Left = 696
+      Height = 25
+      Top = 224
+      Width = 249
+      Caption = 'Comissão Representante'
+    end
+    object DBEdit14: TDBEdit[27]
+      Left = 696
+      Height = 33
+      Top = 248
+      Width = 144
+      DataField = 'COMISREPRE'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 13
+    end
+    object Label15: TLabel[28]
+      Left = 697
+      Height = 25
+      Top = 288
+      Width = 197
+      Caption = 'Comissão Vendedor'
+    end
+    object DBEdit15: TDBEdit[29]
+      Left = 697
+      Height = 33
+      Top = 312
+      Width = 144
+      DataField = 'COMISVEND'
+      DataSource = dtmSolution.dtsRepresentada
+      MaxLength = 0
+      TabOrder = 14
+    end
+  end
+  inherited ZQuery1: TZQuery
+    Left = 1056
+    Top = 8
+  end
+end

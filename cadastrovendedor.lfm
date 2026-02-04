@@ -1,0 +1,361 @@
+inherited frmCadastroVendedor: TfrmCadastroVendedor
+  Height = 644
+  Caption = 'Cadastro Vendedor'
+  ClientHeight = 644
+  OnShow = FormShow
+  inherited pnControle: TPanel
+    inherited btIncluir: TJvXPButton
+      OnClick = btIncluirClick
+    end
+    inherited btAlterar: TJvXPButton
+      OnClick = btAlterarClick
+    end
+    inherited btSalvar: TJvXPButton
+      Glyph.Data = {
+        1754506F727461626C654E6574776F726B477261706869637503000089504E47
+        0D0A1A0A0000000D494844520000002000000020080300000044A48AC6000000
+        1974455874536F6674776172650041646F626520496D616765526561647971C9
+        653C0000018F504C5445000000FFFFFF4E8E0000000000000000000000000000
+        0000408600418300418600428600438600448600468900478900478A00478B00
+        488800488900488A00498A00498C004A8B004B8B007FBD0080B50080B60080B7
+        0080BF0081A90081AC0081B50081B80081B90081BC0081BD0082AE0082AF0082
+        B00082B10082B20082B40082C3009AB2009AB3009ABC009ACA009ACB009ACC00
+        9ACE009AD0009AD2009AD4009BB2009BB5009BB6009BB8009BBA009BBB009BBD
+        009BBE009BBF009BC0009BC1009BC2009BC3009BC4009BC5009BC7009BC9009B
+        CA009BD8009CB7009CB9009CBB009CC2009CC3009CC5009CCB009CCE009CD000
+        9CD2009CD4009CD6009DB5009DBA009DBE009DC0009DC2009DC4009DC6009DC7
+        009DC8009DCA009DCB009EBC009EC9009FDC00A0CF00A0D100A0D300A0D500A0
+        D700A0D900A0DF00A1BB00A1C100A1C300A1C500A1C700A1C900A1CC00A1CD00
+        A1CE00A2BE00B0E621B7EB2BBDED34C1ED3DC1F034C6EE45C9F04ECBF14DCFF0
+        58D4F261D8F36ADCF373E0F57BE5F684E5F87DE9F68EEFF895B81FFC5A000000
+        0874524E5300000106111C373DC60DF26F000001684944415438CB6360240018
+        2857800B30F3F13133E001CC1C2D2D1C7854307335EBE8347331E3966F34D3D5
+        356BC4A58299ABC1DCDCD3D322B4498419BB7CBDA7A597975758969C180B3679
+        EE3A2F2B6F6FEF8462794136A8022614F95A6B3D1B1B9BF06C554176568815CC
+        FCFCCC08F91A5B5B3B3BBB881C3501B83C4F75350F334CBECADEDEC1C1213257
+        1D49BED2C7A712A202C8F6757472728ACAD340C8F396FB393BFB95835430F300
+        D92E2E2ED1F99A0879D18A4457208829E36566E62D8B01B1630BB4E0F20C2CE2
+        0A85716E401057CAC9590A66C5174909C3E51958D884A593FDF581C0BDA4C41D
+        44FB274B23C93330B3B20BCBA4041802818101880C4891419687A8504C0D3482
+        82C054455479880AA5B4206330084A53429787A8504E0F360182E074654C7988
+        0A958C1053D3900C156CF260154292491E1E49924258E5212A6433336571C943
+        54686BE39607AB9090C0230F52C1C6C68A3F2BB0B0E095C70528CEBC00EB5745
+        9C2046BC7D0000000049454E44AE426082
+      }
+    end
+  end
+  inherited pnConsulta: TPanel
+    Height = 588
+    ClientHeight = 588
+    inherited pnPesquisa: TPanel
+      Alignment = taCenter
+      inherited edPesquisa: TEdit
+        Left = 48
+        Top = 16
+      end
+      inherited btPesquisa: TJvXPButton
+        Left = 584
+        Top = 15
+        OnClick = btPesquisaClick
+      end
+    end
+    inherited DBGrid1: TDBGrid
+      Height = 523
+      DataSource = dtmSolution.dtsVendedor
+    end
+  end
+  inherited pnCampos: TPanel
+    Height = 588
+    ClientHeight = 588
+    object pcVendedor: TPageControl[0]
+      Left = 1
+      Height = 586
+      Top = 1
+      Width = 1153
+      ActivePage = tsCadastro
+      Align = alClient
+      TabIndex = 0
+      TabOrder = 0
+      object tsCadastro: TTabSheet
+        Caption = 'Dados de Cadastro'
+        ClientHeight = 548
+        ClientWidth = 1145
+        object DBEdit1: TDBEdit
+          Left = 25
+          Height = 33
+          Top = 32
+          Width = 92
+          DataField = 'CODVENDEDOR'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          MaxLength = 0
+          TabOrder = 0
+        end
+        object Label1: TLabel
+          Left = 25
+          Height = 25
+          Top = 9
+          Width = 68
+          AutoSize = False
+          Caption = 'Código'
+        end
+        object Label2: TLabel
+          Left = 25
+          Height = 25
+          Top = 73
+          Width = 58
+          AutoSize = False
+          Caption = 'Nome'
+        end
+        object DBEdit2: TDBEdit
+          Left = 25
+          Height = 33
+          Top = 96
+          Width = 588
+          DataField = 'NOME'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          MaxLength = 0
+          TabOrder = 1
+        end
+        object Label3: TLabel
+          Left = 25
+          Height = 25
+          Top = 209
+          Width = 93
+          AutoSize = False
+          Caption = 'Endereço'
+        end
+        object DBEdit3: TDBEdit
+          Left = 25
+          Height = 33
+          Top = 232
+          Width = 588
+          DataField = 'ENDERECO'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          MaxLength = 0
+          TabOrder = 2
+        end
+        object Label4: TLabel
+          Left = 26
+          Height = 25
+          Top = 137
+          Width = 38
+          AutoSize = False
+          Caption = 'CPF'
+        end
+        object DBEdit4: TDBEdit
+          Left = 25
+          Height = 33
+          Top = 161
+          Width = 184
+          CustomEditMask = True
+          DataField = 'CPF'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          EditMask = '00.000.000-00;0;_'
+          MaxLength = 13
+          TabOrder = 3
+        end
+        object Label5: TLabel
+          Left = 26
+          Height = 25
+          Top = 281
+          Width = 62
+          AutoSize = False
+          Caption = 'Bairro'
+        end
+        object DBEdit5: TDBEdit
+          Left = 26
+          Height = 33
+          Top = 304
+          Width = 587
+          DataField = 'BAIRRO'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          MaxLength = 0
+          TabOrder = 4
+        end
+        object Label6: TLabel
+          Left = 26
+          Height = 25
+          Top = 352
+          Width = 70
+          AutoSize = False
+          Caption = 'Cidade'
+        end
+        object DBEdit6: TDBEdit
+          Left = 26
+          Height = 33
+          Top = 375
+          Width = 422
+          DataField = 'BAIRRO'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          MaxLength = 0
+          TabOrder = 5
+        end
+        object Label7: TLabel
+          Left = 456
+          Height = 25
+          Top = 137
+          Width = 62
+          AutoSize = False
+          Caption = 'CEP'
+        end
+        object DBEdit7: TDBEdit
+          Left = 458
+          Height = 33
+          Top = 160
+          Width = 155
+          DataField = 'CEP'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          EditMask = '00000-000;0;_'
+          MaxLength = 9
+          TabOrder = 6
+        end
+        object Label8: TLabel
+          Left = 26
+          Height = 25
+          Top = 424
+          Width = 62
+          AutoSize = False
+          Caption = 'Fone'
+        end
+        object DBEdit8: TDBEdit
+          Left = 26
+          Height = 33
+          Top = 447
+          Width = 190
+          CustomEditMask = True
+          DataField = 'FONE'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          EditMask = '(00)0000-0000;0;_'
+          MaxLength = 13
+          TabOrder = 7
+        end
+        object Label9: TLabel
+          Left = 224
+          Height = 25
+          Top = 137
+          Width = 62
+          AutoSize = False
+          Caption = 'RG'
+        end
+        object DBEdit9: TDBEdit
+          Left = 224
+          Height = 33
+          Top = 160
+          Width = 216
+          DataField = 'RG'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          MaxLength = 0
+          TabOrder = 8
+        end
+        object Label10: TLabel
+          Left = 232
+          Height = 25
+          Top = 424
+          Width = 62
+          AutoSize = False
+          Caption = 'Celular'
+        end
+        object DBEdit10: TDBEdit
+          Left = 232
+          Height = 33
+          Top = 447
+          Width = 190
+          CustomEditMask = True
+          DataField = 'CELULAR'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          EditMask = '(00)0000-0000;0;_'
+          MaxLength = 13
+          TabOrder = 9
+        end
+        object Label11: TLabel
+          Left = 432
+          Height = 25
+          Top = 424
+          Width = 62
+          AutoSize = False
+          Caption = 'Fax'
+        end
+        object DBEdit11: TDBEdit
+          Left = 432
+          Height = 33
+          Top = 447
+          Width = 181
+          CustomEditMask = True
+          DataField = 'FAX'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          EditMask = '(00)0000-0000;0;_'
+          MaxLength = 13
+          TabOrder = 10
+        end
+        object Label12: TLabel
+          Left = 538
+          Height = 25
+          Top = 352
+          Width = 70
+          AutoSize = False
+          Caption = 'UF'
+        end
+        object DBEdit12: TDBEdit
+          Left = 538
+          Height = 33
+          Top = 375
+          Width = 75
+          DataField = 'BAIRRO'
+          DataSource = dtmSolution.dtsVendedor
+          AutoSize = False
+          MaxLength = 0
+          TabOrder = 11
+        end
+        object Label13: TLabel
+          Left = 26
+          Height = 25
+          Top = 496
+          Width = 198
+          AutoSize = False
+          Caption = 'Data Nascimento'
+        end
+        object DBDateEdit1: TDBDateEdit
+          Left = 26
+          Height = 33
+          Top = 515
+          Width = 270
+          CalendarDisplaySettings = [dsShowHeadings, dsShowDayNames]
+          DateOrder = doNone
+          DateFormat = 'dd/mm/yyyy'
+          ButtonWidth = 29
+          NumGlyphs = 1
+          MaxLength = 0
+          TabOrder = 12
+          DataField = 'DATANACIMENTO'
+          DataSource = dtmSolution.dtsVendedor
+        end
+      end
+      object TabSheet2: TTabSheet
+        Caption = 'Observações'
+        ClientHeight = 548
+        ClientWidth = 1145
+        object DBMemo1: TDBMemo
+          Left = 0
+          Height = 548
+          Top = 0
+          Width = 1145
+          Align = alClient
+          DataField = 'HISTORICO'
+          DataSource = dtmSolution.dtsVendedor
+          TabOrder = 0
+        end
+      end
+    end
+  end
+end
